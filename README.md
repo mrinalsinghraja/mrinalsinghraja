@@ -1,12 +1,12 @@
 <a href="https://www.msrx.co.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v32.webp">
-    <img src="assets/banner-light-v32.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 32 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v35.webp">
+    <img src="assets/banner-light-v35.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 35 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v32.webp"><img src="assets/btn-catalog-light-v32.webp" height="42" alt="Open all 32 apps"></picture></a>
+  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v35.webp"><img src="assets/btn-catalog-light-v35.webp" height="42" alt="Open all 35 apps"></picture></a>
   <a href="https://www.msrx.co.in/launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-launcher-dark.webp"><img src="assets/btn-launcher-light.webp" height="42" alt="Install the launcher"></picture></a>
   <a href="https://apps.apple.com/us/developer/mrinal-singh-raja/id1879524280"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-appstore-dark.webp"><img src="assets/btn-appstore-light.webp" height="42" alt="App Store"></picture></a>
   <a href="https://mrinalsinghraja.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.webp"><img src="assets/btn-portfolio-light.webp" height="42" alt="Portfolio"></picture></a>
@@ -27,9 +27,9 @@
 
 ## Hi there, I'm Mrinal 👋
 
-Software engineer in Bengaluru. I build these because I enjoy building them: 32 apps are live right now across the web, macOS and iOS, 10 of them native Apple apps, plus a community library platform running for real readers.
+Software engineer in Bengaluru. I build these because I enjoy building them: 35 apps are live right now across the web, macOS and iOS, 13 of them native Apple apps, plus a community library platform running for real readers.
 
-**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 22 of the 32 apps do not ask for an account either. Open one in a private window and it works.
+**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 25 of the 35 apps do not ask for an account either. Open one in a private window and it works.
 
 ### My work
 
@@ -74,7 +74,7 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 32 
 **Milestone, November 2026:** invited by Apple Developer Center Bengaluru to its full-day event "Build and grow your app on Apple platforms", with MSRX PDF Compressor named in the invitation. I am travelling that day, so I will miss this one, and I hope to join the next. [Read my post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528514958800601088/).
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v32.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 32 apps in one place, with search across apps and 238 tools"></a>
+  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v35.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 35 apps in one place, with search across apps and 238 tools"></a>
 </p>
 
 <h2 id="web">Web <sub>· 23 apps, free, no install</sub></h2>
@@ -155,28 +155,31 @@ Every card opens the app. Grouped the same way as the catalog.
 <h2 id="mac">Mac <sub>· 6 native apps, free on the Mac App Store</sub></h2>
 
 <p align="center">
-  <a href="https://apps.apple.com/us/app/msrx-canvas-ai/id6784137969?mt=12"><img src="assets/cards/canvas-ai.webp" width="272" alt="MSRX Canvas AI: paint and annotate screenshots with on-device AI"></a>
-  <a href="https://apps.apple.com/us/app/msrx-seek/id6770491595?mt=12"><img src="assets/cards/msrx-seek.webp" width="272" alt="MSRX Seek: find anything on your Mac instantly"></a>
-  <a href="https://apps.apple.com/us/app/msrx-shield/id6764576967?mt=12"><img src="assets/cards/orionshield.webp" width="272" alt="MSRX Shield: security and privacy protection that stays out of the way"></a>
-  <a href="https://apps.apple.com/us/app/msrx-process-explorer/id6762134959?mt=12"><img src="assets/cards/msrx-process-explorer.webp" width="272" alt="MSRX Process Explorer: which app is slowing your Mac, with a timeline to rewind"></a>
-  <a href="https://apps.apple.com/us/app/msrx-clean/id6761111012?mt=12"><img src="assets/cards/orionclean.webp" width="272" alt="MSRX Clean: reclaim disk space without losing what matters"></a>
+  <a href="https://apps.apple.com/us/app/msrx-canvas-ai/id6784137969?mt=12"><img src="assets/cards/canvas-ai.webp" width="272" alt="MSRX Canvas AI: paint, annotate and create with on-device AI"></a>
+  <a href="https://apps.apple.com/us/app/msrx-seek/id6770491595?mt=12"><img src="assets/cards/msrx-seek.webp" width="272" alt="MSRX Seek: find any file instantly"></a>
+  <a href="https://apps.apple.com/us/app/msrx-shield/id6764576967?mt=12"><img src="assets/cards/orionshield.webp" width="272" alt="MSRX Shield: see what runs, nothing leaves"></a>
+  <a href="https://apps.apple.com/us/app/msrx-process-explorer/id6762134959?mt=12"><img src="assets/cards/msrx-process-explorer.webp" width="272" alt="MSRX Process Explorer: find what slows your computer, with a timeline to rewind"></a>
+  <a href="https://apps.apple.com/us/app/msrx-clean/id6761111012?mt=12"><img src="assets/cards/orionclean.webp" width="272" alt="MSRX Clean: private disk cleanup with undo"></a>
   <a href="https://apps.apple.com/us/app/msrx-pulsenet/id6766838207?mt=12"><img src="assets/cards/msrx-pulsenet-mac.webp" width="272" alt="MSRX PulseNet: is my internet OK, in one plain sentence, native on the Mac"></a>
 </p>
 
 Canvas AI runs its inference on-device through Apple's Foundation Models and Vision frameworks: nothing is uploaded and there is no API key to manage. Shield and Clean are fully sandboxed.
 
-**New in November 2026.** MSRX Seek 2.0, MSRX Process Explorer 2.0 and MSRX PulseNet 2.0.1 are live. Process Explorer answers "which app is slowing my Mac?" in one sentence and has a Rewind timeline that shows what was running up to 7 days ago. PulseNet reads "is my internet OK?" as one plain sentence and adds a Tune-up grade, a 90-day Status page and Ask. In both, Ask runs on the Mac with Apple Intelligence. They need macOS 27, have no account and no ads, and the screenshots on the cards are the ones on their App Store pages.
+**New in November 2026.** MSRX Phone Explorer, MSRX Seek: Files and MSRX PulseNet Mobile reached the App Store for iPhone and iPad on 29 November. MSRX Seek 2.0, MSRX Process Explorer 2.0 and MSRX PulseNet 2.0.1 are live. Process Explorer answers "which app is slowing my Mac?" in one sentence and has a Rewind timeline that shows what was running up to 7 days ago. PulseNet reads "is my internet OK?" as one plain sentence and adds a Tune-up grade, a 90-day Status page and Ask. In both, Ask runs on the Mac with Apple Intelligence. They need macOS 27, have no account and no ads, and the screenshots on the cards are the ones on their App Store pages.
 
-<h2 id="iphone">iPhone and iPad <sub>· 4 native apps, free on the App Store</sub></h2>
+<h2 id="iphone">iPhone and iPad <sub>· 7 native apps, free on the App Store</sub></h2>
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/guardtrack-pro/id6774895956"><img src="assets/cards/guardtrack-pro.webp" width="272" alt="GuardTrack Pro: patrols, incidents and reports for security teams"></a>
   <a href="https://apps.apple.com/us/app/msrx-ai-calculator/id6759639887"><img src="assets/cards/numly.webp" width="272" alt="MSRX AI Calculator: a calculator that understands plain English"></a>
   <a href="https://apps.apple.com/us/app/msrx-pdf-compressor/id6759563556"><img src="assets/cards/pdf-compressor.webp" width="272" alt="MSRX PDF Compressor: shrink PDFs without turning the text into pictures"></a>
   <a href="https://apps.apple.com/us/app/msrx-passportfast/id6759985939"><img src="assets/cards/passportfast.webp" width="272" alt="MSRX PassportFast: passport and ID photos, measured"></a>
+  <a href="https://apps.apple.com/us/app/msrx-phone-explorer/id6839630356"><img src="assets/cards/msrx-phone-explorer.webp" width="272" alt="MSRX Phone Explorer: how your iPhone is really doing, in plain words"></a>
+  <a href="https://apps.apple.com/us/app/msrx-seek-files/id6839525057"><img src="assets/cards/msrx-seek-files.webp" width="272" alt="MSRX Seek: Files: find any file or folder the moment you start typing"></a>
+  <a href="https://apps.apple.com/us/app/msrx-pulsenet-mobile/id6839702334"><img src="assets/cards/msrx-pulsenet-mobile.webp" width="272" alt="MSRX PulseNet Mobile: is my internet OK, in one plain sentence"></a>
 </p>
 
-GuardTrack Pro checkpoints are GPS-verified and timestamped, so a completed patrol is evidence rather than a claim. PDF Compressor runs entirely on the phone.
+The three newest, Phone Explorer, Seek: Files and PulseNet Mobile, are the iPhone and iPad companions of the Mac apps of the same names, and the screenshots on their cards are the ones on their App Store pages. They need iOS 26, have no account and no ads, and keep everything on the device. GuardTrack Pro checkpoints are GPS-verified and timestamped, so a completed patrol is evidence rather than a claim. PDF Compressor runs entirely on the phone.
 
 <h2 id="play-and-read">Play and read</h2>
 

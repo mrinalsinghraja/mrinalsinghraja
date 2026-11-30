@@ -212,11 +212,11 @@ WEB = [
     ("everyday", "msrx-pulsenet", "MSRX PulseNet", "PN", "#7C3AED", "pulsenet.msrx.co.in", "Speed tests and 16 diagnostics", "pulsenet-old.jpg"),
 ]
 MAC = [
-    ("canvas-ai", "MSRX Canvas AI", "CA", "#5B21B6", "Annotate screenshots, on-device AI"),
-    ("msrx-seek", "MSRX Seek", "MS", "#2947E8", "Find anything on your Mac, fast"),
-    ("orionshield", "MSRX Shield", "MS", "#C2410C", "Privacy protection, out of the way"),
-    ("msrx-process-explorer", "MSRX Process Explorer", "PE", "#BE123C", "Which app is slowing your Mac?"),
-    ("orionclean", "MSRX Clean", "MC", "#115E59", "Reclaim space, keep what matters"),
+    ("canvas-ai", "MSRX Canvas AI", "CA", "#5B21B6", "Paint, annotate and create, on-device"),
+    ("msrx-seek", "MSRX Seek", "MS", "#2947E8", "Find any file instantly"),
+    ("orionshield", "MSRX Shield", "MS", "#C2410C", "See what runs. Nothing leaves."),
+    ("msrx-process-explorer", "MSRX Process Explorer", "PE", "#BE123C", "Find what slows your computer"),
+    ("orionclean", "MSRX Clean", "MC", "#115E59", "Private disk cleanup with undo"),
     ("msrx-pulsenet-mac", "MSRX PulseNet", "PN", "#7C3AED", "Is my internet OK? One sentence"),
 ]
 # Mac cards that carry the owner's own App Store screenshot (file in SHOTS), instead of the icon-only store card.
@@ -229,7 +229,16 @@ IOS = [
     ("numly", "MSRX AI Calculator", "AC", "#B45309", "A calculator that reads English"),
     ("pdf-compressor", "MSRX PDF Compressor", "PC", "#7C3AED", "Shrink PDFs, keep text as text"),
     ("passportfast", "MSRX PassportFast", "PF", "#047857", "Passport and ID photos, measured"),
+    ("msrx-phone-explorer", "MSRX Phone Explorer", "PX", "#BE123C", "How your iPhone is really doing"),
+    ("msrx-seek-files", "MSRX Seek: Files", "SF", "#2947E8", "Find any file as you type"),
+    ("msrx-pulsenet-mobile", "MSRX PulseNet Mobile", "PM", "#7C3AED", "Is my internet OK? One sentence"),
 ]
+# iPhone cards that carry the owner's own App Store screenshots (three phones side by side).
+IOSSHOT = {
+    "msrx-phone-explorer": ("apps.apple.com/msrx-phone-explorer", "phone-explorer.jpg"),
+    "msrx-seek-files": ("apps.apple.com/msrx-seek-files", "seek-files.jpg"),
+    "msrx-pulsenet-mobile": ("apps.apple.com/msrx-pulsenet-mobile", "pulsenet-mobile.jpg"),
+}
 PLAY = [
     ("highway-rash", "Highway Rash", "HR", "#C2410C", "msrx.co.in/games/highway-rash", "A 3D motorbike brawl, in the browser", "highway.png", "GAME"),
     ("dave-trophy-run", "Dave's Trophy Run", "DT", "#1D4ED8", "msrx.co.in/games/dave-trophy-run", "An EGA-style platformer, six levels", "dave.png", "GAME"),
@@ -301,10 +310,14 @@ def main():
         else:
             sizes[slug] = store_card(slug, name, line, ini, acc, "Mac App Store", "MAC")
     for slug, name, ini, acc, line in IOS:
-        sizes[slug] = store_card(slug, name, line, ini, acc, "App Store", "iOS")
+        if slug in IOSSHOT:
+            addr, shot = IOSSHOT[slug]
+            sizes[slug] = card(slug, name, line, ini, acc, addr, f"{SHOTS}/{shot}", "iOS")
+        else:
+            sizes[slug] = store_card(slug, name, line, ini, acc, "App Store", "iOS")
     for slug, name, ini, acc, url, line, shot, tag in PLAY:
         sizes[slug] = card(slug, name, line, ini, acc, url, f"{SHOTS}/{shot}", tag)
-    sizes["portal"] = card("portal", "MSRX", "All 32 apps in one place. Install it as one icon.", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
+    sizes["portal"] = card("portal", "MSRX", "All 35 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
     sizes["library"] = card("library", "Mana Jardin Children's Library", "A real library platform, open source under MIT", "MJ", "#BE185D", "library.msrx.co.in", f"{SHOTS}/library.png", "COMMUNITY", width=1632)
     sizes["mana-jardin-portal"] = card("mana-jardin-portal", "Mana Jardin Portal", "Resident portal, open source", "MJ", "#A82878", "www.mj.msrx.co.in", f"{SHOTS}/mana-jardin-portal.jpg", "COMMUNITY", width=1632)
     for slug, name, ini, acc, url, line in PRIVATE:
@@ -326,6 +339,15 @@ def build_only(only):
             else:
                 print(slug, store_card(slug, name, line, ini, acc, "Mac App Store", "MAC"))
             continue
+        i = [x for x in IOS if x[0] == slug]
+        if i:
+            slug, name, ini, acc, line = i[0]
+            if slug in IOSSHOT:
+                addr, shot = IOSSHOT[slug]
+                print(slug, card(slug, name, line, ini, acc, addr, f"{SHOTS}/{shot}", "iOS"))
+            else:
+                print(slug, store_card(slug, name, line, ini, acc, "App Store", "iOS"))
+            continue
         w = [x for x in WEB if x[1] == slug]
         p = [x for x in PRIVATE if x[0] == slug]
         if w:
@@ -337,7 +359,7 @@ def build_only(only):
         elif slug == "thanks":
             print(slug, card("thanks", "Thank You Card Maker", "Durga Puja 2026, personalised", "TY", "#7A1428", "thanks.msrx.co.in", f"{SHOTS}/thanks.png", "COMMUNITY"))
         elif slug == "portal":
-            print(slug, card("portal", "MSRX", "All 32 apps in one place. Install it as one icon.", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632))
+            print(slug, card("portal", "MSRX", "All 35 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632))
 
 
 if __name__ == "__main__":
@@ -406,7 +428,7 @@ def banner(theme):
     d.text((x, 214), "FUTURE. INTELLIGENCE. IMPACT.", font=MONO(22), fill=ink3, anchor="lm")
     d.text((x, 250), "Mrinal Singh Raja", font=DISPLAY(96), fill=ink, anchor="la")
     sub = BODY(36)
-    d.text((x, 392), "32 free apps for the web, Mac and iPhone.", font=sub, fill=ink2, anchor="la")
+    d.text((x, 392), "35 free apps for the web, Mac and iPhone.", font=sub, fill=ink2, anchor="la")
     d.text((x, 440), "No paid tier, anywhere. Most need no sign-up.", font=sub, fill=ink2, anchor="la")
     d.text((x, 516), "BENGALURU · WWW.MSRX.CO.IN", font=MONO(20), fill=ink3, anchor="la")
 
@@ -431,7 +453,7 @@ def banner(theme):
             tile = t
         im.alpha_composite(tile, (gx0 + c * (g + gap), gy0 + r * (g + gap)))
     cap_y = gy0 + rows * g + (rows - 1) * gap + 26
-    d.text((gx0 + (cols * g + (cols - 1) * gap) / 2, cap_y), "23 WEB  ·  5 MAC  ·  4 IPHONE", font=MONO(19), fill=ink3, anchor="ma")
+    d.text((gx0 + (cols * g + (cols - 1) * gap) / 2, cap_y), "23 WEB  ·  5 MAC  ·  7 IPHONE", font=MONO(19), fill=ink3, anchor="ma")
 
     mask = Image.new("L", (W, H), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, W - 1, H - 1), 36, fill=255)
@@ -443,7 +465,7 @@ def banner(theme):
 
 # ── Buttons ────────────────────────────────────────────────────────────────────
 BUTTONS = [
-    ("catalog", "Open all 32 apps", True),
+    ("catalog", "Open all 35 apps", True),
     ("launcher", "Install the launcher", False),
     ("appstore", "App Store", False),
     ("portfolio", "Portfolio", False),
