@@ -27,7 +27,7 @@
 
 ## Hi there, I'm Mrinal 👋
 
-Software engineer in Bengaluru. I build these because I enjoy building them: 36 apps are live right now across the web, macOS and iOS, 15 of them native Apple apps, plus a community library platform running for real readers.
+Software engineer in Bengaluru. I build these because I enjoy building them: 36 apps are live right now across the web, macOS and iOS, 16 of them native Apple apps, plus a community library platform running for real readers.
 
 **Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 26 of the 36 apps do not ask for an account either. Open one in a private window and it works.
 
@@ -45,7 +45,7 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 36 
 |---|---|---|
 | **MSRX Tools**: 238 browser-only tools | Web · TypeScript, Next.js. Free | [tools.msrx.co.in](https://tools.msrx.co.in) |
 | **MSRX Security**: website security score out of 10 | Web · TypeScript, Next.js. Free | [security.msrx.co.in](https://security.msrx.co.in) |
-| **MSRX Split**: trip costs and plans, no server copy | Web · TypeScript, Next.js. Free | [split.msrx.co.in](https://split.msrx.co.in) |
+| **MSRX Split**: trip costs and plans, no server copy | Web and iPhone · Swift, TypeScript. Free | [split.msrx.co.in](https://split.msrx.co.in) · [App Store](https://apps.apple.com/app/msrx-split/id6835123181) |
 | **MSRX Meeting**: encrypted rooms with live captions | Web · TypeScript, Next.js. Free | [meeting.msrx.co.in](https://meeting.msrx.co.in) |
 | **MSRX Dose**: medicine reminders that repeat until you answer | Web and iPhone · Swift, TypeScript. Free | [dose.msrx.co.in](https://dose.msrx.co.in) · [App Store](https://apps.apple.com/us/app/msrx-dose-medicine-reminder/id6834821464) |
 | **MSRX Canvas AI**: annotate screenshots, on-device AI | Mac · Swift, Foundation Models. Free | [Mac App Store](https://apps.apple.com/us/app/msrx-canvas-ai/id6784137969?mt=12) |
@@ -87,38 +87,38 @@ Every card opens the app. Grouped the same way as the catalog.
 <p align="center">
   <a href="https://planner.msrx.co.in"><img src="assets/cards/planner.webp" width="272" alt="MSRX Planner: an academic workspace that plans your week with you"></a>
   <a href="https://story.msrx.co.in"><img src="assets/cards/storyquest.webp" width="272" alt="MSRX StoryQuest: 222 STEM missions where the answer comes from a real equation"></a>
-  <a href="https://lab.msrx.co.in"><img src="assets/cards/jee-hyperlab.webp" width="272" alt="JEE HyperLab: 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE"></a>
+  <a href="https://lab.msrx.co.in"><img src="assets/cards/jee-hyperlab-2612.webp" width="272" alt="JEE HyperLab: 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE"></a>
 </p>
 <h4 align="center">Create <sub>· 3</sub></h4>
 <p align="center"><sub>Charts, diagrams, drawings and codes that have to look right.</sub></p>
 <p align="center">
   <a href="https://graph.msrx.co.in"><img src="assets/cards/graphiq.webp" width="272" alt="MSRX GraphIQ: spreadsheet in, 2D and 3D charts out"></a>
-  <a href="https://canvas.msrx.co.in"><img src="assets/cards/canvasiq.webp" width="272" alt="MSRX CanvasIQ: paint, vector drawing and 3D with an AI copilot"></a>
+  <a href="https://canvas.msrx.co.in"><img src="assets/cards/canvasiq-2612.webp" width="272" alt="MSRX CanvasIQ: paint, vector drawing and 3D with an AI copilot"></a>
   <a href="https://qr.msrx.co.in"><img src="assets/cards/qr-studio.webp" width="272" alt="MSRX QR Studio: 22 QR types with gradients, logos and scan-health scoring"></a>
 </p>
 <h4 align="center">Work <sub>· 6</sub></h4>
 <p align="center"><sub>Meetings, timelines and the CV you are about to send.</sub></p>
 <p align="center">
-  <a href="https://invoice.msrx.co.in"><img src="assets/cards/invoice.webp" width="272" alt="MSRX Invoice: 39 invoice templates, export to PDF, PNG and more, nothing saved"></a>
+  <a href="https://invoice.msrx.co.in"><img src="assets/cards/invoice-2612.webp" width="272" alt="MSRX Invoice: 39 invoice templates, export to PDF, PNG and more, nothing saved"></a>
   <a href="https://meeting.msrx.co.in"><img src="assets/cards/meeting.webp" width="272" alt="MSRX Meeting: encrypted video rooms with real-time captions"></a>
-  <a href="https://cv.msrx.co.in"><img src="assets/cards/incognitocv.webp" width="272" alt="IncognitoCV: score your CV against a job posting without uploading it"></a>
-  <a href="https://gantt.msrx.co.in"><img src="assets/cards/easy-peasy-gantt.webp" width="272" alt="Easy-Peasy Gantt: presentation-ready Gantt charts in seconds"></a>
+  <a href="https://cv.msrx.co.in"><img src="assets/cards/incognitocv-2612.webp" width="272" alt="IncognitoCV: score your CV against a job posting without uploading it"></a>
+  <a href="https://gantt.msrx.co.in"><img src="assets/cards/easy-peasy-gantt-2612.webp" width="272" alt="Easy-Peasy Gantt: presentation-ready Gantt charts in seconds"></a>
   <a href="https://drive.msrx.co.in"><img src="assets/cards/drive.webp" width="272" alt="MSRX Drive: a private file manager in your browser, with a Mac app too"></a>
-  <a href="https://security.msrx.co.in"><img src="assets/cards/security.webp" width="272" alt="MSRX Security: scan any website and get a SWOT security report scored out of 10"></a>
+  <a href="https://security.msrx.co.in"><img src="assets/cards/security-2612.webp" width="272" alt="MSRX Security: scan any website and get a SWOT security report scored out of 10"></a>
 </p>
 <h4 align="center">Everyday <sub>· 11</sub></h4>
 <p align="center"><sub>The small tools you reach for and then forget about.</sub></p>
 <p align="center">
   <a href="https://tools.msrx.co.in"><img src="assets/cards/tools.webp" width="272" alt="MSRX Tools: 238 tools for files, images, video and text, no file ever uploaded"></a>
-  <a href="https://split.msrx.co.in"><img src="assets/cards/split-logo.webp" width="272" alt="MSRX Split: split trip costs and plan the trip with friends, nothing stored on a server"></a>
-  <a href="https://gluconexa.msrx.co.in"><img src="assets/cards/gluconexa.webp" width="272" alt="MSRX GlucoNexa: a private, offline diabetes logbook"></a>
-  <a href="https://flight.msrx.co.in"><img src="assets/cards/flight.webp" width="272" alt="MSRX Flights: the cheapest domestic flight in India, by day and time of day"></a>
-  <a href="https://birthday.msrx.co.in"><img src="assets/cards/birthday.webp" width="272" alt="MSRX Birthday Cards: 678 birthday cards, including one for every date of the year"></a>
-  <a href="https://diwali.msrx.co.in"><img src="assets/cards/diwali.webp" width="272" alt="MSRX Diwali Cards: make a personal Diwali card from 63 designs in 13 languages"></a>
+  <a href="https://split.msrx.co.in"><img src="assets/cards/split-logo-2612.webp" width="272" alt="MSRX Split: split trip costs and plan the trip with friends, nothing stored on a server"></a>
+  <a href="https://gluconexa.msrx.co.in"><img src="assets/cards/gluconexa-2612.webp" width="272" alt="MSRX GlucoNexa: a private, offline diabetes logbook"></a>
+  <a href="https://flight.msrx.co.in"><img src="assets/cards/flight-2612.webp" width="272" alt="MSRX Flights: the cheapest domestic flight in India, by day and time of day"></a>
+  <a href="https://birthday.msrx.co.in"><img src="assets/cards/birthday-2612.webp" width="272" alt="MSRX Birthday Cards: 678 birthday cards, including one for every date of the year"></a>
+  <a href="https://diwali.msrx.co.in"><img src="assets/cards/diwali-2612.webp" width="272" alt="MSRX Diwali Cards: make a personal Diwali card from 63 designs in 13 languages"></a>
   <a href="https://weather.msrx.co.in"><img src="assets/cards/weatherwatch.webp" width="272" alt="MSRX WeatherWatch: weather and multi-hazard early warning in 19 languages"></a>
   <a href="https://upi.msrx.co.in"><img src="assets/cards/upi-desk.webp" width="272" alt="MSRX UPI Desk: 22 UPI tools in English and 22 Indian languages"></a>
   <a href="https://dose.msrx.co.in"><img src="assets/cards/dose.webp" width="272" alt="MSRX Dose: a medicine reminder that repeats until you answer"></a>
-  <a href="https://calorie.msrx.co.in/app"><img src="assets/cards/calorie.webp" width="272" alt="MSRX Calorie AI: a private calorie and burn tracker"></a>
+  <a href="https://calorie.msrx.co.in/app"><img src="assets/cards/calorie-2612.webp" width="272" alt="MSRX Calorie AI: a private calorie and burn tracker"></a>
   <a href="https://pulsenet.msrx.co.in"><img src="assets/cards/msrx-pulsenet.webp" width="272" alt="MSRX PulseNet: speed tests, 16 diagnostics and a copilot for your connection"></a>
 </p>
 
@@ -128,7 +128,7 @@ Every card opens the app. Grouped the same way as the catalog.
 | App | What it does |
 |---|---|
 | **[MSRX Tools](https://tools.msrx.co.in)** | 238 tools for files, images, video, audio, text, money and code. No file is ever uploaded: every file tool reads it on your device. The AI writing tools are the one exception, and say so. |
-| **[MSRX Split](https://split.msrx.co.in)** | Split trip costs with friends and plan the trip together: a shared itinerary with booking numbers and links, red/amber/green for what was missed, photos, budgets, a forecast and an Ask button that answers spending questions on your phone. Data and photos stay on members' devices, never on a server. Optional AI answers send only labels and figures, never names. |
+| **[MSRX Split](https://split.msrx.co.in)** | Split trip costs with friends and plan the trip together: a shared itinerary with booking numbers and links, red/amber/green for what was missed, photos, budgets, a forecast and an Ask button that answers spending questions on your phone. Data and photos stay on members' devices, never on a server. Optional AI answers send only labels and figures, never names. Also a native iPhone app on the [App Store](https://apps.apple.com/app/msrx-split/id6835123181), using the same group code. |
 | **[MSRX Flights](https://flight.msrx.co.in)** | Finds the cheapest domestic flight in India. Search a day or three days either side, one way or return, and see the lowest fare for every day and time of day, then filter by stops, airline and flight number. Fares come from Google Flights, and results open there to book. No account. |
 | **[MSRX Birthday Cards](https://birthday.msrx.co.in)** | 678 birthday cards: a [Birthday Calendar](https://birthday.msrx.co.in/calendar) with one for every date of the year (366, with 29 February), each showing its zodiac constellation, birth flower and birthstone, plus 312 designs in 26 styles. Type their name once and every card is addressed to them; add up to three photos, 42 fonts, and download or send an e-card link. Photos never leave the device. No account, no ads. |
 | **[MSRX Diwali Cards](https://diwali.msrx.co.in)** | Make a personal Happy Diwali card from 63 designs in six styles, in English or 12 Indian languages, and download it as PNG, JPG or PDF. Names and wishes never leave your browser. No account. |
@@ -156,11 +156,11 @@ Every card opens the app. Grouped the same way as the catalog.
 <h2 id="mac">Mac <sub>· 7 native apps, free on the Mac App Store</sub></h2>
 
 <p align="center">
-  <a href="https://apps.apple.com/us/app/msrx-canvas-ai/id6784137969?mt=12"><img src="assets/cards/canvas-ai.webp" width="272" alt="MSRX Canvas AI: paint, annotate and create with on-device AI"></a>
-  <a href="https://apps.apple.com/us/app/msrx-seek/id6770491595?mt=12"><img src="assets/cards/msrx-seek.webp" width="272" alt="MSRX Seek: find any file instantly"></a>
-  <a href="https://apps.apple.com/us/app/msrx-shield/id6764576967?mt=12"><img src="assets/cards/orionshield.webp" width="272" alt="MSRX Shield: see what runs, nothing leaves"></a>
-  <a href="https://apps.apple.com/us/app/msrx-process-explorer/id6762134959?mt=12"><img src="assets/cards/msrx-process-explorer.webp" width="272" alt="MSRX Process Explorer: find what slows your computer, with a timeline to rewind"></a>
-  <a href="https://apps.apple.com/us/app/msrx-clean/id6761111012?mt=12"><img src="assets/cards/orionclean.webp" width="272" alt="MSRX Clean: private disk cleanup with undo"></a>
+  <a href="https://apps.apple.com/us/app/msrx-canvas-ai/id6784137969?mt=12"><img src="assets/cards/canvas-ai-2612.webp" width="272" alt="MSRX Canvas AI: annotate and create with on-device AI"></a>
+  <a href="https://apps.apple.com/us/app/msrx-seek/id6770491595?mt=12"><img src="assets/cards/msrx-seek-2612.webp" width="272" alt="MSRX Seek: find any file instantly"></a>
+  <a href="https://apps.apple.com/us/app/msrx-shield/id6764576967?mt=12"><img src="assets/cards/msrx-shield-2612.webp" width="272" alt="MSRX Shield: see what runs, nothing leaves"></a>
+  <a href="https://apps.apple.com/us/app/msrx-process-explorer/id6762134959?mt=12"><img src="assets/cards/msrx-process-explorer-2612.webp" width="272" alt="MSRX Process Explorer 2.1: a Check-up grade for your Mac, with a timeline to rewind"></a>
+  <a href="https://apps.apple.com/us/app/msrx-clean/id6761111012?mt=12"><img src="assets/cards/msrx-clean-2612.webp" width="272" alt="MSRX Clean: private disk cleanup with undo"></a>
   <a href="https://apps.apple.com/us/app/msrx-pulsenet/id6766838207?mt=12"><img src="assets/cards/msrx-pulsenet-mac.webp" width="272" alt="MSRX PulseNet: is my internet OK, in one plain sentence, native on the Mac"></a>
   <a href="https://apps.apple.com/us/app/msrx-gauge/id6836461824?mt=12"><img src="assets/cards/msrx-gauge.webp" width="272" alt="MSRX Gauge: your computer's vitals, one click away in the menu bar"></a>
 </p>
@@ -171,20 +171,21 @@ Canvas AI runs its inference on-device through Apple's Foundation Models and Vis
 
 **New in November 2026.** MSRX Phone Explorer, MSRX Seek: Files and MSRX PulseNet Mobile reached the App Store for iPhone and iPad on 29 November. MSRX Seek 2.0, MSRX Process Explorer 2.0 and MSRX PulseNet 2.0.1 are live. Process Explorer answers "which app is slowing my Mac?" in one sentence and has a Rewind timeline that shows what was running up to 7 days ago. PulseNet reads "is my internet OK?" as one plain sentence and adds a Tune-up grade, a 90-day Status page and Ask. In both, Ask runs on the Mac with Apple Intelligence. They need macOS 27, have no account and no ads, and the screenshots on the cards are the ones on their App Store pages.
 
-<h2 id="iphone">iPhone and iPad <sub>· 8 native apps, free on the App Store</sub></h2>
+<h2 id="iphone">iPhone and iPad <sub>· 9 native apps, free on the App Store</sub></h2>
 
 <p align="center">
-  <a href="https://apps.apple.com/us/app/guardtrack-pro/id6774895956"><img src="assets/cards/guardtrack-pro.webp" width="272" alt="GuardTrack Pro: patrols, incidents and reports for security teams"></a>
-  <a href="https://apps.apple.com/us/app/msrx-ai-calculator/id6759639887"><img src="assets/cards/numly.webp" width="272" alt="MSRX AI Calculator: a calculator that understands plain English"></a>
-  <a href="https://apps.apple.com/us/app/msrx-pdf-compressor/id6759563556"><img src="assets/cards/pdf-compressor.webp" width="272" alt="MSRX PDF Compressor: shrink PDFs without turning the text into pictures"></a>
-  <a href="https://apps.apple.com/us/app/msrx-passportfast/id6759985939"><img src="assets/cards/passportfast.webp" width="272" alt="MSRX PassportFast: passport and ID photos, measured"></a>
+  <a href="https://apps.apple.com/us/app/guardtrack-pro/id6774895956"><img src="assets/cards/guardtrack-pro-2612.webp" width="272" alt="GuardTrack Pro: patrols, incidents and reports for security teams"></a>
+  <a href="https://apps.apple.com/us/app/msrx-ai-calculator/id6759639887"><img src="assets/cards/numly-2612.webp" width="272" alt="MSRX AI Calculator: a calculator that understands plain English"></a>
+  <a href="https://apps.apple.com/us/app/msrx-pdf-compressor/id6759563556"><img src="assets/cards/pdf-compressor-2612.webp" width="272" alt="MSRX PDF Compressor: shrink PDFs without turning the text into pictures"></a>
+  <a href="https://apps.apple.com/us/app/msrx-passportfast/id6759985939"><img src="assets/cards/passportfast-2612.webp" width="272" alt="MSRX PassportFast: passport and ID photos, measured"></a>
   <a href="https://apps.apple.com/us/app/msrx-phone-explorer/id6839630356"><img src="assets/cards/msrx-phone-explorer.webp" width="272" alt="MSRX Phone Explorer: how your iPhone is really doing, in plain words"></a>
   <a href="https://apps.apple.com/us/app/msrx-seek-files/id6839525057"><img src="assets/cards/msrx-seek-files.webp" width="272" alt="MSRX Seek: Files: find any file or folder the moment you start typing"></a>
   <a href="https://apps.apple.com/us/app/msrx-pulsenet-mobile/id6839702334"><img src="assets/cards/msrx-pulsenet-mobile.webp" width="272" alt="MSRX PulseNet Mobile: is my internet OK, in one plain sentence"></a>
   <a href="https://apps.apple.com/us/app/msrx-dose-medicine-reminder/id6834821464"><img src="assets/cards/msrx-dose-iphone.webp" width="272" alt="MSRX Dose: medicine reminders, now a native iPhone app"></a>
+  <a href="https://apps.apple.com/app/msrx-split/id6835123181"><img src="assets/cards/msrx-split-iphone-2612.webp" width="272" alt="MSRX Split: trip costs and plans, now a native iPhone app"></a>
 </p>
 
-The newest is MSRX Dose: Medicine Reminder, on the App Store since 7 December. It is the iPhone edition of the web app at dose.msrx.co.in: reminders that repeat until you answer and work with the app closed and offline, Time Sensitive notifications, Siri, read-aloud, and the same shared list as the web app by a 12-character code. It needs iOS 17, has no account and no ads, and the screenshots on its card are the ones on its App Store page. Phone Explorer, Seek: Files and PulseNet Mobile are the iPhone and iPad companions of the Mac apps of the same names, and the screenshots on their cards are the ones on their App Store pages. They need iOS 26, have no account and no ads, and keep everything on the device. GuardTrack Pro checkpoints are GPS-verified and timestamped, so a completed patrol is evidence rather than a claim. PDF Compressor runs entirely on the phone.
+The newest is MSRX Split, approved for the App Store on 8 December: the iPhone edition of split.msrx.co.in, using the same group code as the web app, with a day-by-day trip timeline beside the money spent, offline expenses that merge when phones meet, and Ask answered on the iPhone itself. Before it came MSRX Dose: Medicine Reminder, on the App Store since 7 December. It is the iPhone edition of the web app at dose.msrx.co.in: reminders that repeat until you answer and work with the app closed and offline, Time Sensitive notifications, Siri, read-aloud, and the same shared list as the web app by a 12-character code. It needs iOS 17, has no account and no ads, and the screenshots on its card are the ones on its App Store page. Phone Explorer, Seek: Files and PulseNet Mobile are the iPhone and iPad companions of the Mac apps of the same names, and the screenshots on their cards are the ones on their App Store pages. They need iOS 26, have no account and no ads, and keep everything on the device. GuardTrack Pro checkpoints are GPS-verified and timestamped, so a completed patrol is evidence rather than a claim. PDF Compressor runs entirely on the phone. Every iPhone and Mac card now shows the screenshots from that app's current App Store page.
 
 <h2 id="play-and-read">Play and read</h2>
 

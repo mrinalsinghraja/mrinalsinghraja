@@ -189,40 +189,44 @@ WEB = [
     # group, slug, name, initials, accent, url, line, shot
     ("study", "planner", "MSRX Planner", "MP", "#15803D", "planner.msrx.co.in", "Plans the student's week with them", "planner.png"),
     ("study", "storyquest", "MSRX StoryQuest", "SQ", "#A21CAF", "story.msrx.co.in", "222 STEM missions, real equations", "story.png"),
-    ("study", "jee-hyperlab", "JEE HyperLab", "JH", "#4338CA", "lab.msrx.co.in", "204 live PCM simulations for JEE", "lab.png"),
+    ("study", "jee-hyperlab", "JEE HyperLab", "JH", "#4338CA", "lab.msrx.co.in", "204 live PCM simulations for JEE", "jee-hyperlab-2026-12-08.jpg"),
     ("create", "graphiq", "MSRX GraphIQ", "GQ", "#9333EA", "graph.msrx.co.in", "Spreadsheet in, 2D and 3D charts out", "graphiq.png"),
-    ("create", "canvasiq", "MSRX CanvasIQ", "CQ", "#1D4ED8", "canvas.msrx.co.in", "Paint, vectors and 3D with a copilot", "canvasiq.png"),
+    ("create", "canvasiq", "MSRX CanvasIQ", "CQ", "#1D4ED8", "canvas.msrx.co.in", "Paint, vectors and 3D with a copilot", "canvasiq-2026-12-08.jpg"),
     ("create", "qr-studio", "MSRX QR Studio", "QS", "#0E7490", "qr.msrx.co.in", "22 QR types, with scan-health scores", "qrstudio.png"),
-    ("work", "invoice", "MSRX Invoice", "IV", "#4338CA", "invoice.msrx.co.in", "39 invoice templates, nothing saved", "invoice.png"),
+    ("work", "invoice", "MSRX Invoice", "IV", "#4338CA", "invoice.msrx.co.in", "39 invoice templates, nothing saved", "invoice-2026-12-08.jpg"),
     ("work", "meeting", "MSRX Meeting", "MM", "#2563EB", "meeting.msrx.co.in", "Encrypted rooms with live captions", "meeting.png"),
-    ("work", "incognitocv", "IncognitoCV", "IC", "#8A5F1C", "cv.msrx.co.in", "Score a CV without uploading it", "cv.png"),
-    ("work", "easy-peasy-gantt", "Easy-Peasy Gantt", "EG", "#4F46E5", "gantt.msrx.co.in", "Presentation-ready Gantt charts", "gantt.png"),
+    ("work", "incognitocv", "IncognitoCV", "IC", "#8A5F1C", "cv.msrx.co.in", "Score a CV without uploading it", "incognitocv-2026-12-08.jpg"),
+    ("work", "easy-peasy-gantt", "Easy-Peasy Gantt", "EG", "#4F46E5", "gantt.msrx.co.in", "Presentation-ready Gantt charts", "easy-peasy-gantt-2026-12-08.jpg"),
     ("work", "drive", "MSRX Drive", "MD", "#1D4ED8", "drive.msrx.co.in", "A file manager in your browser", "drive.jpg"),
-    ("work", "security", "MSRX Security", "SC", "#0F766E", "security.msrx.co.in", "Website security scored out of 10", "security.png"),
+    ("work", "security", "MSRX Security", "SC", "#0F766E", "security.msrx.co.in", "Website security scored out of 10", "security-2026-12-08.jpg"),
     ("everyday", "tools", "MSRX Tools", "MT", "#0F766E", "tools.msrx.co.in", "238 tools, no file ever uploaded", "tools.png"),
-    ("everyday", "split", "MSRX Split", "SP", "#6A28B8", "split.msrx.co.in", "Plan trips and split costs, no server", "split.png"),
-    ("everyday", "gluconexa", "MSRX GlucoNexa", "GN", "#0A66C2", "gluconexa.msrx.co.in", "A private, offline diabetes log", "gluconexa-pane.jpg"),
-    ("everyday", "flight", "MSRX Flights", "FL", "#0A6E70", "flight.msrx.co.in", "Cheapest flights, day and hour", "flight.png"),
-    ("everyday", "birthday", "MSRX Birthday Cards", "BD", "#C42A5A", "birthday.msrx.co.in", "678 cards, one for every date", "birthday.png"),
-    ("everyday", "diwali", "MSRX Diwali Cards", "DW", "#B4440A", "diwali.msrx.co.in", "63 Diwali cards in 13 languages", "diwali.png"),
+    ("everyday", "split", "MSRX Split", "SP", "#6A28B8", "split.msrx.co.in", "Plan trips and split costs, no server", "split-2026-12-08.jpg"),
+    ("everyday", "gluconexa", "MSRX GlucoNexa", "GN", "#0A66C2", "gluconexa.msrx.co.in", "A private, offline diabetes log", "gluconexa-2026-12-08.jpg"),
+    ("everyday", "flight", "MSRX Flights", "FL", "#0A6E70", "flight.msrx.co.in", "Cheapest flights, day and hour", "flight-2026-12-08.jpg"),
+    ("everyday", "birthday", "MSRX Birthday Cards", "BD", "#C42A5A", "birthday.msrx.co.in", "678 cards, one for every date", "birthday-2026-12-08.jpg"),
+    ("everyday", "diwali", "MSRX Diwali Cards", "DW", "#B4440A", "diwali.msrx.co.in", "63 Diwali cards in 13 languages", "diwali-2026-12-08.jpg"),
     ("everyday", "weatherwatch", "MSRX WeatherWatch", "WW", "#0369A1", "weather.msrx.co.in", "Weather and hazards in 19 languages", "weather.png"),
     ("everyday", "upi-desk", "MSRX UPI Desk", "UD", "#5B45B0", "upi.msrx.co.in", "22 UPI tools, 22 Indian languages", "upi.png"),
     ("everyday", "dose", "MSRX Dose", "MD", "#0F766E", "dose.msrx.co.in", "Medicine reminders that nag until you answer", "dose.png"),
-    ("everyday", "calorie", "MSRX Calorie AI", "CA", "#0B7A5A", "calorie.msrx.co.in", "A private calorie and burn tracker", "calorie.png"),
+    ("everyday", "calorie", "MSRX Calorie AI", "CA", "#0B7A5A", "calorie.msrx.co.in", "A private calorie and burn tracker", "calorie-2026-12-08.jpg"),
     ("everyday", "msrx-pulsenet", "MSRX PulseNet", "PN", "#7C3AED", "pulsenet.msrx.co.in", "Speed tests and 16 diagnostics", "pulsenet-old.jpg"),
 ]
 MAC = [
-    ("canvas-ai", "MSRX Canvas AI", "CA", "#5B21B6", "Paint, annotate and create, on-device"),
+    ("canvas-ai", "MSRX Canvas AI", "CA", "#5B21B6", "Annotate and create, on-device"),
     ("msrx-seek", "MSRX Seek", "MS", "#2947E8", "Find any file instantly"),
-    ("orionshield", "MSRX Shield", "MS", "#C2410C", "See what runs. Nothing leaves."),
+    ("msrx-shield", "MSRX Shield", "MS", "#C2410C", "See what runs. Nothing leaves."),
     ("msrx-process-explorer", "MSRX Process Explorer", "PE", "#BE123C", "Find what slows your computer"),
-    ("orionclean", "MSRX Clean", "MC", "#115E59", "Private disk cleanup with undo"),
+    ("msrx-clean", "MSRX Clean", "MC", "#115E59", "Private disk cleanup with undo"),
     ("msrx-gauge", "MSRX Gauge", "GA", "#4338CA", "Computer vitals in the menu bar"),
     ("msrx-pulsenet-mac", "MSRX PulseNet", "PN", "#7C3AED", "Is my internet OK? One sentence"),
 ]
 # Mac cards that carry the owner's own App Store screenshot (file in SHOTS), instead of the icon-only store card.
 MACSHOT = {
-    "msrx-process-explorer": ("apps.apple.com/process-explorer", "pe-now.jpg"),
+    "msrx-process-explorer": ("apps.apple.com/process-explorer", "pe-checkup.jpg"),
+    "canvas-ai": ("apps.apple.com/msrx-canvas-ai", "canvas-ai.jpg"),
+    "msrx-seek": ("apps.apple.com/msrx-seek", "seek.jpg"),
+    "msrx-shield": ("apps.apple.com/msrx-shield", "shield.jpg"),
+    "msrx-clean": ("apps.apple.com/msrx-clean", "clean.jpg"),
     "msrx-pulsenet-mac": ("apps.apple.com/msrx-pulsenet", "pulsenet-home.jpg"),
     "msrx-gauge": ("apps.apple.com/msrx-gauge", "gauge.jpg"),
 }
@@ -236,6 +240,8 @@ IOS = [
     ("msrx-pulsenet-mobile", "MSRX PulseNet Mobile", "PM", "#7C3AED", "Is my internet OK? One sentence"),
     # The iPhone edition of the web app MSRX Dose: one app, so it stays out of the banner mosaic.
     ("msrx-dose-iphone", "MSRX Dose", "MD", "#0F766E", "Medicine reminders, now on iPhone"),
+    # The iPhone edition of the web app MSRX Split: also one app, also out of the mosaic.
+    ("msrx-split-iphone", "MSRX Split", "SP", "#6A28B8", "Trip costs and plans, now on iPhone"),
 ]
 # iPhone cards that carry the owner's own App Store screenshots (three phones side by side).
 IOSSHOT = {
@@ -243,6 +249,11 @@ IOSSHOT = {
     "msrx-seek-files": ("apps.apple.com/msrx-seek-files", "seek-files.jpg"),
     "msrx-pulsenet-mobile": ("apps.apple.com/msrx-pulsenet-mobile", "pulsenet-mobile.jpg"),
     "msrx-dose-iphone": ("apps.apple.com/msrx-dose", "dose.jpg"),
+    "msrx-split-iphone": ("apps.apple.com/msrx-split", "split-ios.jpg"),
+    "guardtrack-pro": ("apps.apple.com/guardtrack-pro", "guardtrack-pro.jpg"),
+    "numly": ("apps.apple.com/msrx-ai-calculator", "ai-calculator.jpg"),
+    "pdf-compressor": ("apps.apple.com/msrx-pdf-compressor", "pdf-compressor.jpg"),
+    "passportfast": ("apps.apple.com/msrx-passportfast", "passportfast.jpg"),
 }
 PLAY = [
     ("highway-rash", "Highway Rash", "HR", "#C2410C", "msrx.co.in/games/highway-rash", "A 3D motorbike brawl, in the browser", "highway.png", "GAME"),
@@ -438,7 +449,7 @@ def banner(theme):
     d.text((x, 516), "BENGALURU · WWW.MSRX.CO.IN", font=MONO(20), fill=ink3, anchor="la")
 
     # Right: the whole catalog as a mosaic, in catalog order
-    order = [(w[3], hexrgb(w[4])) for w in WEB] + [(m[2], hexrgb(m[3])) for m in MAC if m[0] != "msrx-pulsenet-mac"] + [(i[2], hexrgb(i[3])) for i in IOS if i[0] != "msrx-dose-iphone"]
+    order = [(w[3], hexrgb(w[4])) for w in WEB] + [(m[2], hexrgb(m[3])) for m in MAC if m[0] != "msrx-pulsenet-mac"] + [(i[2], hexrgb(i[3])) for i in IOS if i[0] not in ("msrx-dose-iphone", "msrx-split-iphone")]
     cols, rows = 6, 6
     g, gap = 68, 12
     gx0 = W - 96 - (cols * g + (cols - 1) * gap)
