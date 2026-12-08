@@ -217,12 +217,14 @@ MAC = [
     ("orionshield", "MSRX Shield", "MS", "#C2410C", "See what runs. Nothing leaves."),
     ("msrx-process-explorer", "MSRX Process Explorer", "PE", "#BE123C", "Find what slows your computer"),
     ("orionclean", "MSRX Clean", "MC", "#115E59", "Private disk cleanup with undo"),
+    ("msrx-gauge", "MSRX Gauge", "GA", "#4338CA", "Computer vitals in the menu bar"),
     ("msrx-pulsenet-mac", "MSRX PulseNet", "PN", "#7C3AED", "Is my internet OK? One sentence"),
 ]
 # Mac cards that carry the owner's own App Store screenshot (file in SHOTS), instead of the icon-only store card.
 MACSHOT = {
     "msrx-process-explorer": ("apps.apple.com/process-explorer", "pe-now.jpg"),
     "msrx-pulsenet-mac": ("apps.apple.com/msrx-pulsenet", "pulsenet-home.jpg"),
+    "msrx-gauge": ("apps.apple.com/msrx-gauge", "gauge.jpg"),
 }
 IOS = [
     ("guardtrack-pro", "GuardTrack Pro", "GT", "#3730A3", "Patrols, incidents and reports"),
@@ -232,12 +234,15 @@ IOS = [
     ("msrx-phone-explorer", "MSRX Phone Explorer", "PX", "#BE123C", "How your iPhone is really doing"),
     ("msrx-seek-files", "MSRX Seek: Files", "SF", "#2947E8", "Find any file as you type"),
     ("msrx-pulsenet-mobile", "MSRX PulseNet Mobile", "PM", "#7C3AED", "Is my internet OK? One sentence"),
+    # The iPhone edition of the web app MSRX Dose: one app, so it stays out of the banner mosaic.
+    ("msrx-dose-iphone", "MSRX Dose", "MD", "#0F766E", "Medicine reminders, now on iPhone"),
 ]
 # iPhone cards that carry the owner's own App Store screenshots (three phones side by side).
 IOSSHOT = {
     "msrx-phone-explorer": ("apps.apple.com/msrx-phone-explorer", "phone-explorer.jpg"),
     "msrx-seek-files": ("apps.apple.com/msrx-seek-files", "seek-files.jpg"),
     "msrx-pulsenet-mobile": ("apps.apple.com/msrx-pulsenet-mobile", "pulsenet-mobile.jpg"),
+    "msrx-dose-iphone": ("apps.apple.com/msrx-dose", "dose.jpg"),
 }
 PLAY = [
     ("highway-rash", "Highway Rash", "HR", "#C2410C", "msrx.co.in/games/highway-rash", "A 3D motorbike brawl, in the browser", "highway.png", "GAME"),
@@ -317,7 +322,7 @@ def main():
             sizes[slug] = store_card(slug, name, line, ini, acc, "App Store", "iOS")
     for slug, name, ini, acc, url, line, shot, tag in PLAY:
         sizes[slug] = card(slug, name, line, ini, acc, url, f"{SHOTS}/{shot}", tag)
-    sizes["portal"] = card("portal", "MSRX", "All 35 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
+    sizes["portal"] = card("portal", "MSRX", "All 36 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
     sizes["library"] = card("library", "Mana Jardin Children's Library", "A real library platform, open source under MIT", "MJ", "#BE185D", "library.msrx.co.in", f"{SHOTS}/library.png", "COMMUNITY", width=1632)
     sizes["mana-jardin-portal"] = card("mana-jardin-portal", "Mana Jardin Portal", "Resident portal, open source", "MJ", "#A82878", "www.mj.msrx.co.in", f"{SHOTS}/mana-jardin-portal.jpg", "COMMUNITY", width=1632)
     for slug, name, ini, acc, url, line in PRIVATE:
@@ -359,7 +364,7 @@ def build_only(only):
         elif slug == "thanks":
             print(slug, card("thanks", "Thank You Card Maker", "Durga Puja 2026, personalised", "TY", "#7A1428", "thanks.msrx.co.in", f"{SHOTS}/thanks.png", "COMMUNITY"))
         elif slug == "portal":
-            print(slug, card("portal", "MSRX", "All 35 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632))
+            print(slug, card("portal", "MSRX", "All 36 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632))
 
 
 if __name__ == "__main__":
@@ -428,12 +433,12 @@ def banner(theme):
     d.text((x, 214), "FUTURE. INTELLIGENCE. IMPACT.", font=MONO(22), fill=ink3, anchor="lm")
     d.text((x, 250), "Mrinal Singh Raja", font=DISPLAY(96), fill=ink, anchor="la")
     sub = BODY(36)
-    d.text((x, 392), "35 free apps for the web, Mac and iPhone.", font=sub, fill=ink2, anchor="la")
+    d.text((x, 392), "36 free apps for the web, Mac and iPhone.", font=sub, fill=ink2, anchor="la")
     d.text((x, 440), "No paid tier, anywhere. Most need no sign-up.", font=sub, fill=ink2, anchor="la")
     d.text((x, 516), "BENGALURU · WWW.MSRX.CO.IN", font=MONO(20), fill=ink3, anchor="la")
 
     # Right: the whole catalog as a mosaic, in catalog order
-    order = [(w[3], hexrgb(w[4])) for w in WEB] + [(m[2], hexrgb(m[3])) for m in MAC[:5]] + [(i[2], hexrgb(i[3])) for i in IOS]
+    order = [(w[3], hexrgb(w[4])) for w in WEB] + [(m[2], hexrgb(m[3])) for m in MAC if m[0] != "msrx-pulsenet-mac"] + [(i[2], hexrgb(i[3])) for i in IOS if i[0] != "msrx-dose-iphone"]
     cols, rows = 6, 6
     g, gap = 68, 12
     gx0 = W - 96 - (cols * g + (cols - 1) * gap)
@@ -453,7 +458,7 @@ def banner(theme):
             tile = t
         im.alpha_composite(tile, (gx0 + c * (g + gap), gy0 + r * (g + gap)))
     cap_y = gy0 + rows * g + (rows - 1) * gap + 26
-    d.text((gx0 + (cols * g + (cols - 1) * gap) / 2, cap_y), "23 WEB  ·  5 MAC  ·  7 IPHONE", font=MONO(19), fill=ink3, anchor="ma")
+    d.text((gx0 + (cols * g + (cols - 1) * gap) / 2, cap_y), "23 WEB  ·  6 MAC  ·  7 IPHONE", font=MONO(19), fill=ink3, anchor="ma")
 
     mask = Image.new("L", (W, H), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, W - 1, H - 1), 36, fill=255)
@@ -465,7 +470,7 @@ def banner(theme):
 
 # ── Buttons ────────────────────────────────────────────────────────────────────
 BUTTONS = [
-    ("catalog", "Open all 35 apps", True),
+    ("catalog", "Open all 36 apps", True),
     ("launcher", "Install the launcher", False),
     ("appstore", "App Store", False),
     ("portfolio", "Portfolio", False),
