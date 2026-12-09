@@ -100,7 +100,7 @@ Every card opens the app. Grouped the same way as the catalog.
 <p align="center"><sub>Meetings, timelines and the CV you are about to send.</sub></p>
 <p align="center">
   <a href="https://invoice.msrx.co.in"><img src="assets/cards/invoice-2612.webp" width="272" alt="MSRX Invoice: 39 invoice templates, export to PDF, PNG and more, nothing saved"></a>
-  <a href="https://meeting.msrx.co.in"><img src="assets/cards/meeting.webp" width="272" alt="MSRX Meeting: encrypted video rooms with real-time captions"></a>
+  <a href="https://meeting.msrx.co.in"><img src="assets/cards/meeting-1209-light.webp" width="272" alt="MSRX Meeting: encrypted video rooms with real-time captions"></a>
   <a href="https://cv.msrx.co.in"><img src="assets/cards/incognitocv-2612.webp" width="272" alt="IncognitoCV: score your CV against a job posting without uploading it"></a>
   <a href="https://gantt.msrx.co.in"><img src="assets/cards/easy-peasy-gantt-2612.webp" width="272" alt="Easy-Peasy Gantt: presentation-ready Gantt charts in seconds"></a>
   <a href="https://drive.msrx.co.in"><img src="assets/cards/drive.webp" width="272" alt="MSRX Drive: a private file manager in your browser, with a Mac app too"></a>
@@ -109,19 +109,19 @@ Every card opens the app. Grouped the same way as the catalog.
 <h4 align="center">Cards and invitations <sub>· 6</sub></h4>
 <p align="center"><sub>Painted cards: add the names and a photo, then download or send. Nothing is uploaded.</sub></p>
 <p align="center">
-  <a href="https://birthday.msrx.co.in"><img src="assets/cards/birthday-1209.webp" width="272" alt="MSRX Birthday Cards: 64 painted birthday cards with To, From and a warm wish"></a>
-  <a href="https://marriage.msrx.co.in"><img src="assets/cards/marriage-1209.webp" width="272" alt="MSRX Marriage Cards: 36 anniversary and wedding cards, in English or 12 Indian languages"></a>
-  <a href="https://invite.msrx.co.in"><img src="assets/cards/invite-1209.webp" width="272" alt="MSRX Event Invitations: invitations for 37 occasions, from Griha Pravesh to parties, in English or 12 Indian languages"></a>
-  <a href="https://newyear.msrx.co.in"><img src="assets/cards/newyear-2612.webp" width="272" alt="MSRX New Year Cards: make a Happy New Year 2027 card from 36 paintings, in English or 12 Indian languages"></a>
-  <a href="https://xmas.msrx.co.in"><img src="assets/cards/xmas-2612.webp" width="272" alt="MSRX Christmas Cards: make a Christmas card from 54 paintings, in English or 12 Indian languages"></a>
-  <a href="https://diwali.msrx.co.in"><img src="assets/cards/diwali-2612.webp" width="272" alt="MSRX Diwali Cards: make a personal Diwali card from 63 designs in 13 languages"></a>
+  <a href="https://birthday.msrx.co.in"><img src="assets/cards/birthday-1209-light.webp" width="272" alt="MSRX Birthday Cards: 64 painted birthday cards with To, From and a warm wish"></a>
+  <a href="https://marriage.msrx.co.in"><img src="assets/cards/marriage-1209-light.webp" width="272" alt="MSRX Marriage Cards: 36 anniversary and wedding cards, in English or 12 Indian languages"></a>
+  <a href="https://invite.msrx.co.in"><img src="assets/cards/invite-1209-light.webp" width="272" alt="MSRX Event Invitations: invitations for 37 occasions, from Griha Pravesh to parties, in English or 12 Indian languages"></a>
+  <a href="https://newyear.msrx.co.in"><img src="assets/cards/newyear-1209-light.webp" width="272" alt="MSRX New Year Cards: make a Happy New Year 2027 card from 36 paintings, in English or 12 Indian languages"></a>
+  <a href="https://xmas.msrx.co.in"><img src="assets/cards/xmas-1209-light.webp" width="272" alt="MSRX Christmas Cards: make a Christmas card from 54 paintings, in English or 12 Indian languages"></a>
+  <a href="https://diwali.msrx.co.in"><img src="assets/cards/diwali-1209-light.webp" width="272" alt="MSRX Diwali Cards: make a personal Diwali card from 63 designs in 13 languages"></a>
 </p>
 <h4 align="center">Everyday <sub>· 9</sub></h4>
 <p align="center"><sub>The small tools you reach for and then forget about.</sub></p>
 <p align="center">
-  <a href="https://tools.msrx.co.in"><img src="assets/cards/tools.webp" width="272" alt="MSRX Tools: 238 tools for files, images, video and text, no file ever uploaded"></a>
+  <a href="https://tools.msrx.co.in"><img src="assets/cards/tools-1209-light.webp" width="272" alt="MSRX Tools: 238 tools for files, images, video and text, no file ever uploaded"></a>
   <a href="https://split.msrx.co.in"><img src="assets/cards/split-logo-2612.webp" width="272" alt="MSRX Split: split trip costs and plan the trip with friends, nothing stored on a server"></a>
-  <a href="https://gluconexa.msrx.co.in"><img src="assets/cards/gluconexa-2612.webp" width="272" alt="MSRX GlucoNexa: a private, offline diabetes logbook"></a>
+  <a href="https://gluconexa.msrx.co.in"><img src="assets/cards/gluconexa-1209-light.webp" width="272" alt="MSRX GlucoNexa: a private, offline diabetes logbook"></a>
   <a href="https://flight.msrx.co.in"><img src="assets/cards/flight-2612.webp" width="272" alt="MSRX Flights: the cheapest domestic flight in India, by day and time of day"></a>
   <a href="https://weather.msrx.co.in"><img src="assets/cards/weatherwatch.webp" width="272" alt="MSRX WeatherWatch: weather and multi-hazard early warning in 19 languages"></a>
   <a href="https://upi.msrx.co.in"><img src="assets/cards/upi-desk.webp" width="272" alt="MSRX UPI Desk: 22 UPI tools in English and 22 Indian languages"></a>
