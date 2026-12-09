@@ -1,12 +1,12 @@
 <a href="https://www.msrx.co.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v37.webp">
-    <img src="assets/banner-light-v37.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 38 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v38.webp">
+    <img src="assets/banner-light-v38.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 40 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v37.webp"><img src="assets/btn-catalog-light-v37.webp" height="42" alt="Open all 38 apps"></picture></a>
+  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v38.webp"><img src="assets/btn-catalog-light-v38.webp" height="42" alt="Open all 40 apps"></picture></a>
   <a href="https://www.msrx.co.in/launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-launcher-dark.webp"><img src="assets/btn-launcher-light.webp" height="42" alt="Install the launcher"></picture></a>
   <a href="https://apps.apple.com/us/developer/mrinal-singh-raja/id1879524280"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-appstore-dark.webp"><img src="assets/btn-appstore-light.webp" height="42" alt="App Store"></picture></a>
   <a href="https://mrinalsinghraja.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.webp"><img src="assets/btn-portfolio-light.webp" height="42" alt="Portfolio"></picture></a>
@@ -27,9 +27,9 @@
 
 ## Hi there, I'm Mrinal 👋
 
-Software engineer in Bengaluru. I build these because I enjoy building them: 38 apps are live right now across the web, macOS and iOS, 16 of them native Apple apps, plus a community library platform running for real readers.
+Software engineer in Bengaluru. I build these because I enjoy building them: 40 apps are live right now across the web, macOS and iOS, 16 of them native Apple apps, plus a community library platform running for real readers.
 
-**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 28 of the 38 apps do not ask for an account either. Open one in a private window and it works.
+**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 30 of the 40 apps do not ask for an account either. Open one in a private window and it works.
 
 ### My work
 
@@ -75,10 +75,10 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 38 
 **Milestone, November 2026:** invited by Apple Developer Center Bengaluru to its full-day event "Build and grow your app on Apple platforms", with MSRX PDF Compressor named in the invitation. I am travelling that day, so I will miss this one, and I hope to join the next. [Read my post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528514958800601088/).
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v37.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 38 apps in one place, with search across apps and 238 tools"></a>
+  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v38.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 40 apps in one place, with search across apps and 238 tools"></a>
 </p>
 
-<h2 id="web">Web <sub>· 25 apps, free, no install</sub></h2>
+<h2 id="web">Web <sub>· 27 apps, free, no install</sub></h2>
 
 Every card opens the app. Grouped the same way as the catalog.
 
@@ -106,17 +106,23 @@ Every card opens the app. Grouped the same way as the catalog.
   <a href="https://drive.msrx.co.in"><img src="assets/cards/drive.webp" width="272" alt="MSRX Drive: a private file manager in your browser, with a Mac app too"></a>
   <a href="https://security.msrx.co.in"><img src="assets/cards/security-2612.webp" width="272" alt="MSRX Security: scan any website and get a SWOT security report scored out of 10"></a>
 </p>
-<h4 align="center">Everyday <sub>· 13</sub></h4>
+<h4 align="center">Cards and invitations <sub>· 6</sub></h4>
+<p align="center"><sub>Painted cards: add the names and a photo, then download or send. Nothing is uploaded.</sub></p>
+<p align="center">
+  <a href="https://birthday.msrx.co.in"><img src="assets/cards/birthday-1209.webp" width="272" alt="MSRX Birthday Cards: 64 painted birthday cards with To, From and a warm wish"></a>
+  <a href="https://marriage.msrx.co.in"><img src="assets/cards/marriage-1209.webp" width="272" alt="MSRX Marriage Cards: 36 anniversary and wedding cards, in English or 12 Indian languages"></a>
+  <a href="https://invite.msrx.co.in"><img src="assets/cards/invite-1209.webp" width="272" alt="MSRX Event Invitations: invitations for 37 occasions, from Griha Pravesh to parties, in English or 12 Indian languages"></a>
+  <a href="https://newyear.msrx.co.in"><img src="assets/cards/newyear-2612.webp" width="272" alt="MSRX New Year Cards: make a Happy New Year 2027 card from 36 paintings, in English or 12 Indian languages"></a>
+  <a href="https://xmas.msrx.co.in"><img src="assets/cards/xmas-2612.webp" width="272" alt="MSRX Christmas Cards: make a Christmas card from 54 paintings, in English or 12 Indian languages"></a>
+  <a href="https://diwali.msrx.co.in"><img src="assets/cards/diwali-2612.webp" width="272" alt="MSRX Diwali Cards: make a personal Diwali card from 63 designs in 13 languages"></a>
+</p>
+<h4 align="center">Everyday <sub>· 9</sub></h4>
 <p align="center"><sub>The small tools you reach for and then forget about.</sub></p>
 <p align="center">
   <a href="https://tools.msrx.co.in"><img src="assets/cards/tools.webp" width="272" alt="MSRX Tools: 238 tools for files, images, video and text, no file ever uploaded"></a>
   <a href="https://split.msrx.co.in"><img src="assets/cards/split-logo-2612.webp" width="272" alt="MSRX Split: split trip costs and plan the trip with friends, nothing stored on a server"></a>
   <a href="https://gluconexa.msrx.co.in"><img src="assets/cards/gluconexa-2612.webp" width="272" alt="MSRX GlucoNexa: a private, offline diabetes logbook"></a>
   <a href="https://flight.msrx.co.in"><img src="assets/cards/flight-2612.webp" width="272" alt="MSRX Flights: the cheapest domestic flight in India, by day and time of day"></a>
-  <a href="https://birthday.msrx.co.in"><img src="assets/cards/birthday-2612.webp" width="272" alt="MSRX Birthday Cards: 678 birthday cards, including one for every date of the year"></a>
-  <a href="https://diwali.msrx.co.in"><img src="assets/cards/diwali-2612.webp" width="272" alt="MSRX Diwali Cards: make a personal Diwali card from 63 designs in 13 languages"></a>
-  <a href="https://xmas.msrx.co.in"><img src="assets/cards/xmas-2612.webp" width="272" alt="MSRX Christmas Cards: make a Christmas card from 54 paintings, in English or 12 Indian languages"></a>
-  <a href="https://newyear.msrx.co.in"><img src="assets/cards/newyear-2612.webp" width="272" alt="MSRX New Year Cards: make a Happy New Year 2027 card from 36 paintings, in English or 12 Indian languages"></a>
   <a href="https://weather.msrx.co.in"><img src="assets/cards/weatherwatch.webp" width="272" alt="MSRX WeatherWatch: weather and multi-hazard early warning in 19 languages"></a>
   <a href="https://upi.msrx.co.in"><img src="assets/cards/upi-desk.webp" width="272" alt="MSRX UPI Desk: 22 UPI tools in English and 22 Indian languages"></a>
   <a href="https://dose.msrx.co.in"><img src="assets/cards/dose.webp" width="272" alt="MSRX Dose: a medicine reminder that repeats until you answer"></a>
@@ -132,10 +138,12 @@ Every card opens the app. Grouped the same way as the catalog.
 | **[MSRX Tools](https://tools.msrx.co.in)** | 238 tools for files, images, video, audio, text, money and code. No file is ever uploaded: every file tool reads it on your device. The AI writing tools are the one exception, and say so. |
 | **[MSRX Split](https://split.msrx.co.in)** | Split trip costs with friends and plan the trip together: a shared itinerary with booking numbers and links, red/amber/green for what was missed, photos, budgets, a forecast and an Ask button that answers spending questions on your phone. Data and photos stay on members' devices, never on a server. Optional AI answers send only labels and figures, never names. Also a native iPhone app on the [App Store](https://apps.apple.com/app/msrx-split/id6835123181), using the same group code. |
 | **[MSRX Flights](https://flight.msrx.co.in)** | Finds the cheapest domestic flight in India. Search a day or three days either side, one way or return, and see the lowest fare for every day and time of day, then filter by stops, airline and flight number. Fares come from Google Flights, and results open there to book. No account. |
-| **[MSRX Birthday Cards](https://birthday.msrx.co.in)** | 678 birthday cards: a [Birthday Calendar](https://birthday.msrx.co.in/calendar) with one for every date of the year (366, with 29 February), each showing its zodiac constellation, birth flower and birthstone, plus 312 designs in 26 styles. Type their name once and every card is addressed to them; add up to three photos, 42 fonts, and download or send an e-card link. Photos never leave the device. No account, no ads. |
+| **[MSRX Birthday Cards](https://birthday.msrx.co.in)** | 64 painted birthday cards in nine collections, from Elegant and Floral to Anime and Kids. Type who it is for and who it is from, pick a warm wish that suits a colleague, a relative or a friend, then download it or send it as a link. Nothing you write leaves the device. No account, no ads. |
 | **[MSRX Diwali Cards](https://diwali.msrx.co.in)** | Make a personal Happy Diwali card from 63 designs in six styles, in English or 12 Indian languages, and download it as PNG, JPG or PDF. Names and wishes never leave your browser. No account. |
 | **[MSRX Christmas Cards](https://xmas.msrx.co.in)** | Make a Christmas card from 54 paintings in seven collections: bright red, classic snow scenes, the Nativity, luxe gold, anime, kids and an Indian Christmas from Goa to the hills. Add names and a photo that hangs in a glass bauble, in English or 12 Indian languages, and download it as PNG, JPG or PDF or send it to WhatsApp. Names and photos never leave your browser. No account, no ads. |
 | **[MSRX New Year Cards](https://newyear.msrx.co.in)** | Make a Happy New Year 2027 card from 36 paintings in six collections: midnight gold, fireworks over Marine Drive, India Gate and Howrah Bridge, first-light sunrises, anime, kids and champagne cards for colleagues. Add names and a photo in a round gold frame, in English or 12 Indian languages, and download or send. Names and photos never leave your browser. No account, no ads. |
+| **[MSRX Marriage Cards](https://marriage.msrx.co.in)** | Make a Happy Anniversary or wedding card from 36 paintings in six collections: golden vows, shaadi, romantic India, blush florals, anime love and ivory and gold. Add the couple's names and a photo, in English or 12 Indian languages, and download or send. Names and photos never leave your browser. No account, no ads. |
+| **[MSRX Event Invitations](https://invite.msrx.co.in)** | Invitations for 37 occasions: Griha Pravesh, Satyanarayan Puja, Ganesh Chaturthi, naming and birthday parties, wedding events, milestones and community events. Add the date and place, in English or 12 Indian languages, and download or send. Nothing is uploaded. No account, no ads. |
 | **[MSRX GlucoNexa](https://gluconexa.msrx.co.in)** | A private diabetes logbook (beta) that keeps everything on your own device: no account and no server copy of your readings. Log glucose, meals from more than 130 foods including Indian staples, medicines, activity and sleep, scan a meter's screen on the device, and take a printable report to your doctor. A logbook, not a medical device: it never recommends doses. |
 | **[JEE HyperLab](https://lab.msrx.co.in)** | 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE. Each is its own engine, not a template with swapped constants. |
 | **[MSRX StoryQuest](https://story.msrx.co.in)** | 222 STEM missions for classes 1–10 where the answer is solved from a real equation, never authored to fit the story. Ask AI on every page explains a doubt at the level you pick, and Quiz me tests you from easy to challenge, with every question solved twice before it is shown. |
