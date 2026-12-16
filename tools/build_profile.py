@@ -190,6 +190,7 @@ WEB = [
     ("study", "planner", "MSRX Planner", "MP", "#15803D", "planner.msrx.co.in", "Plans the student's week with them", "planner.png"),
     ("study", "storyquest", "MSRX StoryQuest", "SQ", "#A21CAF", "story.msrx.co.in", "222 STEM missions, real equations", "story.png"),
     ("study", "jee-hyperlab", "JEE HyperLab", "JH", "#4338CA", "lab.msrx.co.in", "204 live PCM simulations for JEE", "jee-hyperlab-2026-12-08.jpg"),
+    ("study", "kannada", "Namaskara Kannada", "NK", "#0B6E66", "kannada.msrx.co.in", "Everyday Kannada, explained in Assamese", "kannada.jpg"),
     ("create", "graphiq", "MSRX GraphIQ", "GQ", "#9333EA", "graph.msrx.co.in", "Spreadsheet in, 2D and 3D charts out", "graphiq.png"),
     ("create", "canvasiq", "MSRX CanvasIQ", "CQ", "#1D4ED8", "canvas.msrx.co.in", "Paint, vectors and 3D with a copilot", "canvasiq-2026-12-08.jpg"),
     ("create", "qr-studio", "MSRX QR Studio", "QS", "#0E7490", "qr.msrx.co.in", "22 QR types, with scan-health scores", "qrstudio.png"),
@@ -337,7 +338,7 @@ def main():
             sizes[slug] = store_card(slug, name, line, ini, acc, "App Store", "iOS")
     for slug, name, ini, acc, url, line, shot, tag in PLAY:
         sizes[slug] = card(slug, name, line, ini, acc, url, f"{SHOTS}/{shot}", tag)
-    sizes["portal"] = card("portal", "MSRX", "All 40 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
+    sizes["portal"] = card("portal", "MSRX", "All 41 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
     sizes["library"] = card("library", "Mana Jardin Children's Library", "A real library platform, open source under MIT", "MJ", "#BE185D", "library.msrx.co.in", f"{SHOTS}/library.png", "COMMUNITY", width=1632)
     sizes["mana-jardin-portal"] = card("mana-jardin-portal", "Mana Jardin Portal", "Resident portal, open source", "MJ", "#A82878", "www.mj.msrx.co.in", f"{SHOTS}/mana-jardin-portal.jpg", "COMMUNITY", width=1632)
     for slug, name, ini, acc, url, line in PRIVATE:
@@ -379,7 +380,7 @@ def build_only(only):
         elif slug == "thanks":
             print(slug, card("thanks", "Thank You Card Maker", "Durga Puja 2026, personalised", "TY", "#7A1428", "thanks.msrx.co.in", f"{SHOTS}/thanks.png", "COMMUNITY"))
         elif slug == "portal":
-            print(slug, card("portal", "MSRX", "All 40 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632))
+            print(slug, card("portal", "MSRX", "All 41 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632))
 
 
 if __name__ == "__main__":
@@ -448,7 +449,7 @@ def banner(theme):
     d.text((x, 214), "FUTURE. INTELLIGENCE. IMPACT.", font=MONO(22), fill=ink3, anchor="lm")
     d.text((x, 250), "Mrinal Singh Raja", font=DISPLAY(96), fill=ink, anchor="la")
     sub = BODY(36)
-    d.text((x, 392), "40 free apps for the web, Mac and iPhone.", font=sub, fill=ink2, anchor="la")
+    d.text((x, 392), "41 free apps for the web, Mac and iPhone.", font=sub, fill=ink2, anchor="la")
     d.text((x, 440), "No paid tier, anywhere. Most need no sign-up.", font=sub, fill=ink2, anchor="la")
     d.text((x, 516), "BENGALURU · WWW.MSRX.CO.IN", font=MONO(20), fill=ink3, anchor="la")
 
@@ -486,7 +487,7 @@ def banner(theme):
 
 # ── Buttons ────────────────────────────────────────────────────────────────────
 BUTTONS = [
-    ("catalog", "Open all 40 apps", True),
+    ("catalog", "Open all 41 apps", True),
     ("launcher", "Install the launcher", False),
     ("appstore", "App Store", False),
     ("portfolio", "Portfolio", False),

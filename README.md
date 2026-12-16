@@ -1,12 +1,12 @@
 <a href="https://www.msrx.co.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v38.webp">
-    <img src="assets/banner-light-v38.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 40 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v40.webp">
+    <img src="assets/banner-light-v40.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 41 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v38.webp"><img src="assets/btn-catalog-light-v38.webp" height="42" alt="Open all 40 apps"></picture></a>
+  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v40.webp"><img src="assets/btn-catalog-light-v40.webp" height="42" alt="Open all 41 apps"></picture></a>
   <a href="https://www.msrx.co.in/launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-launcher-dark.webp"><img src="assets/btn-launcher-light.webp" height="42" alt="Install the launcher"></picture></a>
   <a href="https://apps.apple.com/us/developer/mrinal-singh-raja/id1879524280"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-appstore-dark.webp"><img src="assets/btn-appstore-light.webp" height="42" alt="App Store"></picture></a>
   <a href="https://mrinalsinghraja.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.webp"><img src="assets/btn-portfolio-light.webp" height="42" alt="Portfolio"></picture></a>
@@ -27,9 +27,9 @@
 
 ## Hi there, I'm Mrinal 👋
 
-Software engineer in Bengaluru. I build these because I enjoy building them: 40 apps are live right now across the web, macOS and iOS, 16 of them native Apple apps, plus a community library platform running for real readers.
+Software engineer in Bengaluru. I build these because I enjoy building them: 41 apps are live right now across the web, macOS and iOS, 16 of them native Apple apps, plus a community library platform running for real readers.
 
-**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 30 of the 40 apps do not ask for an account either. Open one in a private window and it works.
+**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 31 of the 41 apps do not ask for an account either. Open one in a private window and it works.
 
 ### My work
 
@@ -75,19 +75,20 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 40 
 **Milestone, November 2026:** invited by Apple Developer Center Bengaluru to its full-day event "Build and grow your app on Apple platforms", with MSRX PDF Compressor named in the invitation. I am travelling that day, so I will miss this one, and I hope to join the next. [Read my post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528514958800601088/).
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v39.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 40 apps in one place, with search across apps and 238 tools"></a>
+  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v40.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 41 apps in one place, with search across apps and 238 tools"></a>
 </p>
 
-<h2 id="web">Web <sub>· 27 apps, free, no install</sub></h2>
+<h2 id="web">Web <sub>· 28 apps, free, no install</sub></h2>
 
 Every card opens the app. Grouped the same way as the catalog.
 
-<h4 align="center">Study <sub>· 3</sub></h4>
-<p align="center"><sub>Plan a term, drill a topic, or watch an equation move.</sub></p>
+<h4 align="center">Study <sub>· 4</sub></h4>
+<p align="center"><sub>Plan a term, drill a topic, watch an equation move, or learn Kannada.</sub></p>
 <p align="center">
   <a href="https://planner.msrx.co.in"><img src="assets/cards/planner.webp" width="272" alt="MSRX Planner: an academic workspace that plans your week with you"></a>
   <a href="https://story.msrx.co.in"><img src="assets/cards/storyquest.webp" width="272" alt="MSRX StoryQuest: 222 STEM missions where the answer comes from a real equation"></a>
   <a href="https://lab.msrx.co.in"><img src="assets/cards/jee-hyperlab-2612.webp" width="272" alt="JEE HyperLab: 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE"></a>
+  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada.webp" width="272" alt="Namaskara Kannada: everyday Kannada for Assamese speakers in Bengaluru"></a>
 </p>
 <h4 align="center">Create <sub>· 3</sub></h4>
 <p align="center"><sub>Charts, diagrams, drawings and codes that have to look right.</sub></p>
@@ -146,6 +147,7 @@ Every card opens the app. Grouped the same way as the catalog.
 | **[MSRX Event Invitations](https://invite.msrx.co.in)** | Invitations for 37 occasions: Griha Pravesh, Satyanarayan Puja, Ganesh Chaturthi, naming and birthday parties, wedding events, milestones and community events. Add the date and place, in English or 12 Indian languages, and download or send. Nothing is uploaded. No account, no ads. |
 | **[MSRX GlucoNexa](https://gluconexa.msrx.co.in)** | A private diabetes logbook (beta) that keeps everything on your own device: no account and no server copy of your readings. Log glucose, meals from more than 130 foods including Indian staples, medicines, activity and sleep, scan a meter's screen on the device, and take a printable report to your doctor. A logbook, not a medical device: it never recommends doses. |
 | **[JEE HyperLab](https://lab.msrx.co.in)** | 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE. Each is its own engine, not a template with swapped constants. |
+| **[Namaskara Kannada](https://kannada.msrx.co.in)** | Everyday spoken Kannada for Assamese speakers who have moved to Bengaluru: 179 words, 17 phrases and real-life conversations (auto, rent, shops, doctor), each line in Assamese script, English and Kannada script with an easy pronunciation guide and a voice. Quiz, saved words and an AI helper. No account, no ads, works offline. |
 | **[MSRX StoryQuest](https://story.msrx.co.in)** | 222 STEM missions for classes 1–10 where the answer is solved from a real equation, never authored to fit the story. Ask AI on every page explains a doubt at the level you pick, and Quiz me tests you from easy to challenge, with every question solved twice before it is shown. |
 | **[MSRX Planner](https://planner.msrx.co.in)** | An academic workspace that plans the week with the student. Offline-first: writes queue locally and reconcile on reconnect. |
 | **[MSRX WeatherWatch](https://weather.msrx.co.in)** | Live conditions, 7-day forecasts, UV and air quality, and 15 hazard engines behind one API, with an assistant that answers in 19 languages. |
