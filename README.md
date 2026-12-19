@@ -1,12 +1,12 @@
 <a href="https://www.msrx.co.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v41.webp">
-    <img src="assets/banner-light-v41.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 41 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v46.webp">
+    <img src="assets/banner-light-v46.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 46 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v40.webp"><img src="assets/btn-catalog-light-v40.webp" height="42" alt="Open all 41 apps"></picture></a>
+  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v46.webp"><img src="assets/btn-catalog-light-v46.webp" height="42" alt="Open all 46 apps"></picture></a>
   <a href="https://www.msrx.co.in/launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-launcher-dark.webp"><img src="assets/btn-launcher-light.webp" height="42" alt="Install the launcher"></picture></a>
   <a href="https://apps.apple.com/us/developer/mrinal-singh-raja/id1879524280"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-appstore-dark.webp"><img src="assets/btn-appstore-light.webp" height="42" alt="App Store"></picture></a>
   <a href="https://mrinalsinghraja.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.webp"><img src="assets/btn-portfolio-light.webp" height="42" alt="Portfolio"></picture></a>
@@ -28,9 +28,9 @@
 
 ## Hi there, I'm Mrinal 👋
 
-Software engineer in Bengaluru. I build these because I enjoy building them: 41 apps are live right now across the web, macOS and iOS, 18 of them native Apple apps, plus a community library platform running for real readers.
+Software engineer in Bengaluru. I build these because I enjoy building them: 46 apps are live right now: 28 on the web, 7 for the Mac and 11 for iPhone and iPad (each version counted as an app), plus a community library platform running for real readers.
 
-**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 31 of the 41 apps do not ask for an account either. Open one in a private window and it works.
+**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 27 of the 28 web apps do not ask for an account either. Open one in a private window and it works.
 
 <h2 id="learn-kannada">নমস্কাৰ · ನಮಸ್ಕಾರ <sub>· Community project: learn Kannada</sub></h2>
 
@@ -86,7 +86,7 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 41 
 **Milestone, November 2026:** invited by Apple Developer Center Bengaluru to its full-day event "Build and grow your app on Apple platforms", with MSRX PDF Compressor named in the invitation. I am travelling that day, so I will miss this one, and I hope to join the next. [Read my post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528514958800601088/).
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v40.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 41 apps in one place, with search across apps and 238 tools"></a>
+  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v46.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 46 apps in one place, with search across apps and 238 tools"></a>
 </p>
 
 <h2 id="web">Web <sub>· 28 apps, free, no install</sub></h2>
