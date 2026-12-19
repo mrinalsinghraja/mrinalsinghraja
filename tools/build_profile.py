@@ -190,7 +190,7 @@ WEB = [
     ("study", "planner", "MSRX Planner", "MP", "#15803D", "planner.msrx.co.in", "Plans the student's week with them", "planner.png"),
     ("study", "storyquest", "MSRX StoryQuest", "SQ", "#A21CAF", "story.msrx.co.in", "222 STEM missions, real equations", "story.png"),
     ("study", "jee-hyperlab", "JEE HyperLab", "JH", "#4338CA", "lab.msrx.co.in", "204 live PCM simulations for JEE", "jee-hyperlab-2026-12-08.jpg"),
-    ("study", "kannada", "Namaskara Kannada", "NK", "#0B6E66", "kannada.msrx.co.in", "Everyday Kannada, explained in Assamese", "kannada.jpg"),
+    ("study", "kannada", "Namaskara Kannada", "NK", "#0B6E66", "kannada.msrx.co.in", "Everyday Kannada, explained in Assamese", "kannada-2026-12-19.png"),
     ("create", "graphiq", "MSRX GraphIQ", "GQ", "#9333EA", "graph.msrx.co.in", "Spreadsheet in, 2D and 3D charts out", "graphiq.png"),
     ("create", "canvasiq", "MSRX CanvasIQ", "CQ", "#1D4ED8", "canvas.msrx.co.in", "Paint, vectors and 3D with a copilot", "canvasiq-2026-12-08.jpg"),
     ("create", "qr-studio", "MSRX QR Studio", "QS", "#0E7490", "qr.msrx.co.in", "22 QR types, with scan-health scores", "qrstudio.png"),
@@ -247,6 +247,8 @@ IOS = [
     ("msrx-dose-iphone", "MSRX Dose", "MD", "#0F766E", "Medicine reminders, now on iPhone"),
     # The iPhone edition of the web app MSRX Split: also one app, also out of the mosaic.
     ("msrx-split-iphone", "MSRX Split", "SP", "#6A28B8", "Trip costs and plans, now on iPhone"),
+    ("msrx-gluconexa-iphone", "MSRX GlucoNexa", "GN", "#0A66C2", "Your health logbook, now on iPhone"),
+    ("msrx-calorie-iphone", "MSRX Calorie AI", "CA", "#0B7A5A", "Food and burn, now on iPhone"),
 ]
 # iPhone cards that carry the owner's own App Store screenshots (three phones side by side).
 IOSSHOT = {
@@ -255,6 +257,8 @@ IOSSHOT = {
     "msrx-pulsenet-mobile": ("apps.apple.com/msrx-pulsenet-mobile", "pulsenet-mobile.jpg"),
     "msrx-dose-iphone": ("apps.apple.com/msrx-dose", "dose.jpg"),
     "msrx-split-iphone": ("apps.apple.com/msrx-split", "split-ios.jpg"),
+    "msrx-gluconexa-iphone": ("apps.apple.com/msrx-gluconexa", "gluconexa-ios.jpg"),
+    "msrx-calorie-iphone": ("apps.apple.com/msrx-calorie-ai", "calorie-ios.jpg"),
     "guardtrack-pro": ("apps.apple.com/guardtrack-pro", "guardtrack-pro.jpg"),
     "numly": ("apps.apple.com/msrx-ai-calculator", "ai-calculator.jpg"),
     "pdf-compressor": ("apps.apple.com/msrx-pdf-compressor", "pdf-compressor.jpg"),
@@ -339,6 +343,7 @@ def main():
     for slug, name, ini, acc, url, line, shot, tag in PLAY:
         sizes[slug] = card(slug, name, line, ini, acc, url, f"{SHOTS}/{shot}", tag)
     sizes["portal"] = card("portal", "MSRX", "All 41 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
+    sizes["kannada-feature"] = card("kannada-feature", "Learn Kannada", "Made for Assamese speakers", "NK", "#0B6E66", "kannada.msrx.co.in", f"{SHOTS}/kannada-phones.jpg", "COMMUNITY", width=1632)
     sizes["library"] = card("library", "Mana Jardin Children's Library", "A real library platform, open source under MIT", "MJ", "#BE185D", "library.msrx.co.in", f"{SHOTS}/library.png", "COMMUNITY", width=1632)
     sizes["mana-jardin-portal"] = card("mana-jardin-portal", "Mana Jardin Portal", "Resident portal, open source", "MJ", "#A82878", "www.mj.msrx.co.in", f"{SHOTS}/mana-jardin-portal.jpg", "COMMUNITY", width=1632)
     for slug, name, ini, acc, url, line in PRIVATE:
@@ -454,7 +459,7 @@ def banner(theme):
     d.text((x, 516), "BENGALURU · WWW.MSRX.CO.IN", font=MONO(20), fill=ink3, anchor="la")
 
     # Right: the whole catalog as a mosaic, in catalog order
-    order = [(w[3], hexrgb(w[4])) for w in WEB] + [(m[2], hexrgb(m[3])) for m in MAC if m[0] != "msrx-pulsenet-mac"] + [(i[2], hexrgb(i[3])) for i in IOS if i[0] not in ("msrx-dose-iphone", "msrx-split-iphone")]
+    order = [(w[3], hexrgb(w[4])) for w in WEB] + [(m[2], hexrgb(m[3])) for m in MAC if m[0] != "msrx-pulsenet-mac"] + [(i[2], hexrgb(i[3])) for i in IOS if not i[0].endswith("-iphone")]
     cols = 7
     rows = -(-len(order) // cols)
     g, gap = 68, 12

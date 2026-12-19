@@ -1,7 +1,7 @@
 <a href="https://www.msrx.co.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v40.webp">
-    <img src="assets/banner-light-v40.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 41 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v41.webp">
+    <img src="assets/banner-light-v41.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 41 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
   </picture>
 </a>
 
@@ -15,6 +15,7 @@
 
 <p align="center">
   <b>Jump to</b> &nbsp;
+  <a href="#learn-kannada">Learn Kannada</a> ·
   <a href="#web">Web</a> ·
   <a href="#mac">Mac</a> ·
   <a href="#iphone">iPhone</a> ·
@@ -27,9 +28,19 @@
 
 ## Hi there, I'm Mrinal 👋
 
-Software engineer in Bengaluru. I build these because I enjoy building them: 41 apps are live right now across the web, macOS and iOS, 16 of them native Apple apps, plus a community library platform running for real readers.
+Software engineer in Bengaluru. I build these because I enjoy building them: 41 apps are live right now across the web, macOS and iOS, 18 of them native Apple apps, plus a community library platform running for real readers.
 
 **Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 31 of the 41 apps do not ask for an account either. Open one in a private window and it works.
+
+<h2 id="learn-kannada">নমস্কাৰ · ನಮಸ್ಕಾರ <sub>· Community project: learn Kannada</sub></h2>
+
+<p align="center">
+  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-feature-1219b.webp" width="840" alt="Namaskara Kannada: three screens showing the Play section, the home page with the phrase of the day, and real-life conversations"></a>
+</p>
+
+**[Namaskara Kannada](https://kannada.msrx.co.in)** helps Assamese speakers who have moved to Bengaluru pick up everyday spoken Kannada, so taking an auto or buying vegetables gets easier. 587 words and 70 phrases in three levels, a voice for every line, real-life conversations, stories and games. Free, no account, no ads, and it works offline. The lines are still being checked by native speakers, and corrections are welcome.
+
+<p align="center"><b><a href="https://kannada.msrx.co.in">Start learning at kannada.msrx.co.in →</a></b></p>
 
 ### My work
 
@@ -88,7 +99,7 @@ Every card opens the app. Grouped the same way as the catalog.
   <a href="https://planner.msrx.co.in"><img src="assets/cards/planner.webp" width="272" alt="MSRX Planner: an academic workspace that plans your week with you"></a>
   <a href="https://story.msrx.co.in"><img src="assets/cards/storyquest.webp" width="272" alt="MSRX StoryQuest: 222 STEM missions where the answer comes from a real equation"></a>
   <a href="https://lab.msrx.co.in"><img src="assets/cards/jee-hyperlab-2612.webp" width="272" alt="JEE HyperLab: 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE"></a>
-  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada.webp" width="272" alt="Namaskara Kannada: everyday Kannada for Assamese speakers in Bengaluru"></a>
+  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-1219.webp" width="272" alt="Namaskara Kannada: everyday Kannada for Assamese speakers in Bengaluru"></a>
 </p>
 <h4 align="center">Create <sub>· 3</sub></h4>
 <p align="center"><sub>Charts, diagrams, drawings and codes that have to look right.</sub></p>
@@ -147,7 +158,7 @@ Every card opens the app. Grouped the same way as the catalog.
 | **[MSRX Event Invitations](https://invite.msrx.co.in)** | Invitations for 37 occasions: Griha Pravesh, Satyanarayan Puja, Ganesh Chaturthi, naming and birthday parties, wedding events, milestones and community events. Add the date and place, in English or 12 Indian languages, and download or send. Nothing is uploaded. No account, no ads. |
 | **[MSRX GlucoNexa](https://gluconexa.msrx.co.in)** | A private diabetes logbook (beta) that keeps everything on your own device: no account and no server copy of your readings. Log glucose, meals from more than 130 foods including Indian staples, medicines, activity and sleep, scan a meter's screen on the device, and take a printable report to your doctor. A logbook, not a medical device: it never recommends doses. |
 | **[JEE HyperLab](https://lab.msrx.co.in)** | 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE. Each is its own engine, not a template with swapped constants. |
-| **[Namaskara Kannada](https://kannada.msrx.co.in)** | Everyday spoken Kannada for Assamese speakers who have moved to Bengaluru: 179 words, 17 phrases and real-life conversations (auto, rent, shops, doctor), each line in Assamese script, English and Kannada script with an easy pronunciation guide and a voice. Quiz, saved words and an AI helper. No account, no ads, works offline. |
+| **[Namaskara Kannada](https://kannada.msrx.co.in)** | Everyday spoken Kannada for Assamese speakers who have moved to Bengaluru: 587 words, 70 phrases and real-life conversations (auto, rent, shops, doctor), each line in Assamese script, English and Kannada script with an easy pronunciation guide and a voice. Quiz, saved words and an AI helper. No account, no ads, works offline. |
 | **[MSRX StoryQuest](https://story.msrx.co.in)** | 222 STEM missions for classes 1–10 where the answer is solved from a real equation, never authored to fit the story. Ask AI on every page explains a doubt at the level you pick, and Quiz me tests you from easy to challenge, with every question solved twice before it is shown. |
 | **[MSRX Planner](https://planner.msrx.co.in)** | An academic workspace that plans the week with the student. Offline-first: writes queue locally and reconcile on reconnect. |
 | **[MSRX WeatherWatch](https://weather.msrx.co.in)** | Live conditions, 7-day forecasts, UV and air quality, and 15 hazard engines behind one API, with an assistant that answers in 19 languages. |
@@ -181,11 +192,11 @@ Every card opens the app. Grouped the same way as the catalog.
 
 Canvas AI runs its inference on-device through Apple's Foundation Models and Vision frameworks: nothing is uploaded and there is no API key to manage. Shield and Clean are fully sandboxed.
 
-**New in December 2026.** MSRX Gauge reached the Mac App Store on 4 December: processor, memory, network, disk, battery and graphics in the menu bar, with a health check line, a two-page PDF report, alerts you set and Ask on the Mac. It has no network access at all and needs macOS 15. MSRX Process Explorer 2.1 adds a Check-up grade from ten quick tests, live Vitals, Compare, saved Incidents, Reports, a Watchlist and 30 days of history, and MSRX Clean 2.1.2 is live.
+**New in December 2026.** MSRX GlucoNexa and MSRX Calorie AI reached the App Store for iPhone on 18 December. MSRX Gauge reached the Mac App Store on 4 December: processor, memory, network, disk, battery and graphics in the menu bar, with a health check line, a two-page PDF report, alerts you set and Ask on the Mac. It has no network access at all and needs macOS 15. MSRX Process Explorer 2.1 adds a Check-up grade from ten quick tests, live Vitals, Compare, saved Incidents, Reports, a Watchlist and 30 days of history, and MSRX Clean 2.1.2 is live.
 
 **New in November 2026.** MSRX Phone Explorer, MSRX Seek: Files and MSRX PulseNet Mobile reached the App Store for iPhone and iPad on 29 November. MSRX Seek 2.0, MSRX Process Explorer 2.0 and MSRX PulseNet 2.0.1 are live. Process Explorer answers "which app is slowing my Mac?" in one sentence and has a Rewind timeline that shows what was running up to 7 days ago. PulseNet reads "is my internet OK?" as one plain sentence and adds a Tune-up grade, a 90-day Status page and Ask. In both, Ask runs on the Mac with Apple Intelligence. They need macOS 27, have no account and no ads, and the screenshots on the cards are the ones on their App Store pages.
 
-<h2 id="iphone">iPhone and iPad <sub>· 9 native apps, free on the App Store</sub></h2>
+<h2 id="iphone">iPhone and iPad <sub>· 11 native apps, free on the App Store</sub></h2>
 
 <p align="center">
   <a href="https://apps.apple.com/us/app/guardtrack-pro/id6774895956"><img src="assets/cards/guardtrack-pro-2612.webp" width="272" alt="GuardTrack Pro: patrols, incidents and reports for security teams"></a>
@@ -197,6 +208,8 @@ Canvas AI runs its inference on-device through Apple's Foundation Models and Vis
   <a href="https://apps.apple.com/us/app/msrx-pulsenet-mobile/id6839702334"><img src="assets/cards/msrx-pulsenet-mobile.webp" width="272" alt="MSRX PulseNet Mobile: is my internet OK, in one plain sentence"></a>
   <a href="https://apps.apple.com/us/app/msrx-dose-medicine-reminder/id6834821464"><img src="assets/cards/msrx-dose-iphone.webp" width="272" alt="MSRX Dose: medicine reminders, now a native iPhone app"></a>
   <a href="https://apps.apple.com/app/msrx-split/id6835123181"><img src="assets/cards/msrx-split-iphone-2612.webp" width="272" alt="MSRX Split: trip costs and plans, now a native iPhone app"></a>
+  <a href="https://apps.apple.com/us/app/msrx-gluconexa/id6835181969"><img src="assets/cards/msrx-gluconexa-iphone-1219.webp" width="272" alt="MSRX GlucoNexa: a private health logbook, now a native iPhone app"></a>
+  <a href="https://apps.apple.com/us/app/msrx-calorie-ai/id6834887744"><img src="assets/cards/msrx-calorie-iphone-1219b.webp" width="272" alt="MSRX Calorie AI: food and burn tracking, now a native iPhone app"></a>
 </p>
 
 The newest is MSRX Split, approved for the App Store on 8 December: the iPhone edition of split.msrx.co.in, using the same group code as the web app, with a day-by-day trip timeline beside the money spent, offline expenses that merge when phones meet, and Ask answered on the iPhone itself. Before it came MSRX Dose: Medicine Reminder, on the App Store since 7 December. It is the iPhone edition of the web app at dose.msrx.co.in: reminders that repeat until you answer and work with the app closed and offline, Time Sensitive notifications, Siri, read-aloud, and the same shared list as the web app by a 12-character code. It needs iOS 17, has no account and no ads, and the screenshots on its card are the ones on its App Store page. Phone Explorer, Seek: Files and PulseNet Mobile are the iPhone and iPad companions of the Mac apps of the same names, and the screenshots on their cards are the ones on their App Store pages. They need iOS 26, have no account and no ads, and keep everything on the device. GuardTrack Pro checkpoints are GPS-verified and timestamped, so a completed patrol is evidence rather than a claim. PDF Compressor runs entirely on the phone. Every iPhone and Mac card now shows the screenshots from that app's current App Store page.
