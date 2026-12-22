@@ -15,7 +15,7 @@
 
 <p align="center">
   <b>Jump to</b> &nbsp;
-  <a href="#learn-kannada">Learn Kannada (5 languages)</a> ·
+  <a href="#learn-kannada">Learn Kannada (13 languages)</a> ·
   <a href="#web">Web</a> ·
   <a href="#mac">Mac</a> ·
   <a href="#iphone">iPhone</a> ·
@@ -32,13 +32,13 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 46 
 
 **Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 27 of the 28 web apps do not ask for an account either. Open one in a private window and it works.
 
-<h2 id="learn-kannada">নমস্কাৰ · नमस्ते · Hello → ನಮಸ್ಕಾರ <sub>· Community project: learn Kannada in Assamese, Hindi, Bengali, Odia or English</sub></h2>
+<h2 id="learn-kannada">নমস্কাৰ · नमस्ते · Hello → ನಮಸ್ಕಾರ <sub>· Community project: learn Kannada in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English</sub></h2>
 
 <p align="center">
   <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-feature-1221-5lang.webp" width="900" alt="Namaskara Kannada, a community project: the home page in Assamese, Hindi, Bengali, Odia and English, with 618 words, 70 phrases and 12 stories"></a>
 </p>
 
-**[Namaskara Kannada](https://kannada.msrx.co.in)** is a community project for anyone who has moved to Bengaluru and wants to speak everyday Kannada, so taking an auto, renting a room or buying vegetables gets easier. **Learn it in Assamese, Hindi, Bengali, Odia or English**: pick your language at the top of any page and every word, conversation and story follows. 618 words and 70 phrases in three levels, a voice for every line, real-life conversations, 12 stories and games. Free, no account, no ads, and it works offline. The lines are still being checked by native speakers, and anyone can report a mistake from any card.
+**[Namaskara Kannada](https://kannada.msrx.co.in)** is a community project for anyone who has moved to Bengaluru and wants to speak everyday Kannada, so taking an auto, renting a room or buying vegetables gets easier. **Learn it in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English**: pick your language at the top of any page and every word, conversation and story follows. 618 words and 70 phrases in three levels, a voice for every line, real-life conversations, 12 stories and games. Free, no account, no ads, and it works offline. The lines are still being checked by native speakers, and anyone can report a mistake from any card.
 
 <p align="center"><b>Start learning:&nbsp; <a href="https://kannada.msrx.co.in/as/">অসমীয়াত শিকক</a> &nbsp;·&nbsp; <a href="https://kannada.msrx.co.in/hi/">हिंदी में सीखें</a> &nbsp;·&nbsp; <a href="https://kannada.msrx.co.in/bn/">বাংলায় শিখুন</a> &nbsp;·&nbsp; <a href="https://kannada.msrx.co.in/or/">ଓଡ଼ିଆରେ ଶିଖନ୍ତୁ</a> &nbsp;·&nbsp; <a href="https://kannada.msrx.co.in/en/">Learn in English</a></b></p>
 
@@ -158,7 +158,7 @@ Every card opens the app. Grouped the same way as the catalog.
 | **[MSRX Event Invitations](https://invite.msrx.co.in)** | Invitations for 37 occasions: Griha Pravesh, Satyanarayan Puja, Ganesh Chaturthi, naming and birthday parties, wedding events, milestones and community events. Add the date and place, in English or 12 Indian languages, and download or send. Nothing is uploaded. No account, no ads. |
 | **[MSRX GlucoNexa](https://gluconexa.msrx.co.in)** | A private diabetes logbook (beta) that keeps everything on your own device: no account and no server copy of your readings. Log glucose, meals from more than 130 foods including Indian staples, medicines, activity and sleep, scan a meter's screen on the device, and take a printable report to your doctor. A logbook, not a medical device: it never recommends doses. |
 | **[JEE HyperLab](https://lab.msrx.co.in)** | 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE. Each is its own engine, not a template with swapped constants. |
-| **[Namaskara Kannada](https://kannada.msrx.co.in)** | Community project: everyday spoken Kannada for anyone who has moved to Bengaluru, taught in Assamese, Hindi, Bengali, Odia or English. 618 words, 70 phrases, real-life conversations (auto, rent, shops, doctor) and 12 stories, each line in Kannada script with an easy pronunciation guide and a voice. Quiz, saved words, report a mistake and an AI helper. No account, no ads, works offline. |
+| **[Namaskara Kannada](https://kannada.msrx.co.in)** | Community project: everyday spoken Kannada for anyone who has moved to Bengaluru, taught in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English. 618 words, 70 phrases, real-life conversations (auto, rent, shops, doctor) and 12 stories, each line in Kannada script with an easy pronunciation guide and a voice. Quiz, saved words, report a mistake and an AI helper. No account, no ads, works offline. |
 | **[MSRX StoryQuest](https://story.msrx.co.in)** | 222 STEM missions for classes 1–10 where the answer is solved from a real equation, never authored to fit the story. Ask AI on every page explains a doubt at the level you pick, and Quiz me tests you from easy to challenge, with every question solved twice before it is shown. |
 | **[MSRX Planner](https://planner.msrx.co.in)** | An academic workspace that plans the week with the student. Offline-first: writes queue locally and reconcile on reconnect. |
 | **[MSRX WeatherWatch](https://weather.msrx.co.in)** | Live conditions, 7-day forecasts, UV and air quality, and 15 hazard engines behind one API, with an assistant that answers in 19 languages. |
