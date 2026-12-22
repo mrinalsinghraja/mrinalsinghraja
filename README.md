@@ -35,7 +35,7 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 46 
 <h2 id="learn-kannada">নমস্কাৰ · नमस्ते · Hello → ನಮಸ್ಕಾರ <sub>· Community project: learn Kannada in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English</sub></h2>
 
 <p align="center">
-  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-feature-1222-13lang.webp" width="900" alt="Namaskara Kannada, a community project: the home page in seven of its 13 languages, Hindi in the middle, with 587 words, 70 phrases and 12 stories"></a>
+  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-feature-1222-three.webp" width="900" alt="Namaskara Kannada, a community project: the home page in Assamese, Hindi and English, with 587 words, 70 phrases and 12 stories"></a>
 </p>
 
 **[Namaskara Kannada](https://kannada.msrx.co.in)** is a community project for anyone who has moved to Bengaluru and wants to speak everyday Kannada, so taking an auto, renting a room or buying vegetables gets easier. **Learn it in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English**: pick your language at the top of any page and every word, conversation and story follows. 587 words and 70 phrases in three levels, a voice for every line, real-life conversations, 12 stories and games. Free, no account, no ads, and it works offline. The lines are still being checked by native speakers, and anyone can report a mistake from any card.
