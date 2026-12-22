@@ -35,7 +35,7 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 46 
 <h2 id="learn-kannada">নমস্কাৰ · नमस्ते · Hello → ನಮಸ್ಕಾರ <sub>· Community project: learn Kannada in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English</sub></h2>
 
 <p align="center">
-  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-feature-1221-5lang.webp" width="900" alt="Namaskara Kannada, a community project: the home page in Assamese, Hindi, Bengali, Odia and English, with 618 words, 70 phrases and 12 stories"></a>
+  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-feature-1222-13lang.webp" width="900" alt="Namaskara Kannada, a community project: the home page in seven of its 13 languages, Hindi in the middle, with 618 words, 70 phrases and 12 stories"></a>
 </p>
 
 **[Namaskara Kannada](https://kannada.msrx.co.in)** is a community project for anyone who has moved to Bengaluru and wants to speak everyday Kannada, so taking an auto, renting a room or buying vegetables gets easier. **Learn it in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English**: pick your language at the top of any page and every word, conversation and story follows. 618 words and 70 phrases in three levels, a voice for every line, real-life conversations, 12 stories and games. Free, no account, no ads, and it works offline. The lines are still being checked by native speakers, and anyone can report a mistake from any card.
@@ -99,7 +99,7 @@ Every card opens the app. Grouped the same way as the catalog.
   <a href="https://planner.msrx.co.in"><img src="assets/cards/planner.webp" width="272" alt="MSRX Planner: an academic workspace that plans your week with you"></a>
   <a href="https://story.msrx.co.in"><img src="assets/cards/storyquest.webp" width="272" alt="MSRX StoryQuest: 222 STEM missions where the answer comes from a real equation"></a>
   <a href="https://lab.msrx.co.in"><img src="assets/cards/jee-hyperlab-2612.webp" width="272" alt="JEE HyperLab: 204 interactive Physics, Chemistry and Maths simulations for IIT-JEE"></a>
-  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-1221-5lang.webp" width="272" alt="Namaskara Kannada: everyday Kannada in Assamese, Hindi, Bengali, Odia or English, for life in Bengaluru"></a>
+  <a href="https://kannada.msrx.co.in"><img src="assets/cards/kannada-1222-13lang.webp" width="272" alt="Namaskara Kannada: everyday Kannada in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English, for life in Bengaluru"></a>
 </p>
 <h4 align="center">Create <sub>· 3</sub></h4>
 <p align="center"><sub>Charts, diagrams, drawings and codes that have to look right.</sub></p>
