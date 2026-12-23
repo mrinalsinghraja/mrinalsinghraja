@@ -267,6 +267,7 @@ IOSSHOT = {
 PLAY = [
     ("highway-rash", "Highway Rash", "HR", "#C2410C", "msrx.co.in/games/highway-rash", "A 3D motorbike brawl, in the browser", "highway.png", "GAME"),
     ("dave-trophy-run", "Dave's Trophy Run", "DT", "#1D4ED8", "msrx.co.in/games/dave-trophy-run", "An EGA-style platformer, six levels", "dave.png", "GAME"),
+    ("teen-patti", "Teen Patti", "TP", "#B45309", "msrx.co.in/games/teen-patti", "Cards with friends, play chips only", "teen-patti.png", "GAME"),
     ("articles", "MSRX Articles", "AR", "#6D28D9", "articles.msrx.co.in", "AI explained twice: plain words, then maths", "articles.png", "READ"),
     ("news", "MSRX News", "NW", "#0E7490", "news.msrx.co.in", "Short, sourced briefs on AI and technology", "news.png", "READ"),
 ]
@@ -342,7 +343,7 @@ def main():
             sizes[slug] = store_card(slug, name, line, ini, acc, "App Store", "iOS")
     for slug, name, ini, acc, url, line, shot, tag in PLAY:
         sizes[slug] = card(slug, name, line, ini, acc, url, f"{SHOTS}/{shot}", tag)
-    sizes["portal"] = card("portal", "MSRX", "All 46 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
+    sizes["portal"] = card("portal", "MSRX", "All 50 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632)
     sizes["kannada-feature"] = card("kannada-feature", "Learn Kannada", "Made for Assamese speakers", "NK", "#0B6E66", "kannada.msrx.co.in", f"{SHOTS}/kannada-phones.jpg", "COMMUNITY", width=1632)
     sizes["library"] = card("library", "Mana Jardin Children's Library", "A real library platform, open source under MIT", "MJ", "#BE185D", "library.msrx.co.in", f"{SHOTS}/library.png", "COMMUNITY", width=1632)
     sizes["mana-jardin-portal"] = card("mana-jardin-portal", "Mana Jardin Portal", "Resident portal, open source", "MJ", "#A82878", "www.mj.msrx.co.in", f"{SHOTS}/mana-jardin-portal.jpg", "COMMUNITY", width=1632)
@@ -382,10 +383,13 @@ def build_only(only):
         elif p:
             slug, name, ini, acc, url, line = p[0]
             print(slug, private_card(slug, name, line, ini, acc, url))
+        elif slug in {x[0] for x in PLAY}:
+            slug, name, ini, acc, url, line, shot, tag = next(x for x in PLAY if x[0] == slug)
+            print(slug, card(slug, name, line, ini, acc, url, f"{SHOTS}/{shot}", tag))
         elif slug == "thanks":
             print(slug, card("thanks", "Thank You Card Maker", "Durga Puja 2026, personalised", "TY", "#7A1428", "thanks.msrx.co.in", f"{SHOTS}/thanks.png", "COMMUNITY"))
         elif slug == "portal":
-            print(slug, card("portal", "MSRX", "All 46 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632))
+            print(slug, card("portal", "MSRX", "All 50 apps in one place", "MX", "#6D28D9", "www.msrx.co.in", f"{SHOTS}/portal.png", "WEB", width=1632))
 
 
 if __name__ == "__main__":
@@ -454,15 +458,17 @@ def banner(theme):
     d.text((x, 214), "FUTURE. INTELLIGENCE. IMPACT.", font=MONO(22), fill=ink3, anchor="lm")
     d.text((x, 250), "Mrinal Singh Raja", font=DISPLAY(96), fill=ink, anchor="la")
     sub = BODY(36)
-    d.text((x, 392), "46 free apps for the web, Mac and iPhone.", font=sub, fill=ink2, anchor="la")
+    d.text((x, 392), "50 free apps for the web, Mac and iPhone.", font=sub, fill=ink2, anchor="la")
     d.text((x, 440), "No paid tier, anywhere. Most need no sign-up.", font=sub, fill=ink2, anchor="la")
     d.text((x, 516), "BENGALURU · WWW.MSRX.CO.IN", font=MONO(20), fill=ink3, anchor="la")
 
     # Right: the whole catalog as a mosaic, in catalog order
-    order = [(w[3], hexrgb(w[4])) for w in WEB] + [(m[2], hexrgb(m[3])) for m in MAC if m[0] != "msrx-pulsenet-mac"] + [(i[2], hexrgb(i[3])) for i in IOS if not i[0].endswith("-iphone")]
-    cols = 7
+    # The library and the games count as web apps too (owner, 2026-12-23).
+    extra = [("ML", hexrgb("#0F766E"))] + [(g[2], hexrgb(g[3])) for g in PLAY if g[7] == "GAME"]
+    order = [(w[3], hexrgb(w[4])) for w in WEB] + extra + [(m[2], hexrgb(m[3])) for m in MAC if m[0] != "msrx-pulsenet-mac"] + [(i[2], hexrgb(i[3])) for i in IOS if not i[0].endswith("-iphone")]
+    cols = 8
     rows = -(-len(order) // cols)
-    g, gap = 68, 12
+    g, gap = 62, 11
     gx0 = W - 96 - (cols * g + (cols - 1) * gap)
     gy0 = (H - (rows * g + (rows - 1) * gap)) // 2 - 10
     for n, (ini, acc) in enumerate(order):
@@ -480,7 +486,7 @@ def banner(theme):
             tile = t
         im.alpha_composite(tile, (gx0 + c * (g + gap), gy0 + r * (g + gap)))
     cap_y = gy0 + rows * g + (rows - 1) * gap + 26
-    d.text((gx0 + (cols * g + (cols - 1) * gap) / 2, cap_y), f"{len(WEB)} WEB  ·  {len(MAC)} MAC  ·  {len(IOS)} IPHONE", font=MONO(19), fill=ink3, anchor="ma")
+    d.text((gx0 + (cols * g + (cols - 1) * gap) / 2, cap_y), f"{len(WEB) + len(extra)} WEB  ·  {len(MAC)} MAC  ·  {len(IOS)} IPHONE", font=MONO(19), fill=ink3, anchor="ma")
 
     mask = Image.new("L", (W, H), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, W - 1, H - 1), 36, fill=255)
@@ -492,7 +498,7 @@ def banner(theme):
 
 # ── Buttons ────────────────────────────────────────────────────────────────────
 BUTTONS = [
-    ("catalog", "Open all 46 apps", True),
+    ("catalog", "Open all 50 apps", True),
     ("launcher", "Install the launcher", False),
     ("appstore", "App Store", False),
     ("portfolio", "Portfolio", False),

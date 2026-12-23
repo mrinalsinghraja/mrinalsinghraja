@@ -1,12 +1,12 @@
 <a href="https://www.msrx.co.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v46.webp">
-    <img src="assets/banner-light-v46.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 46 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v50.webp">
+    <img src="assets/banner-light-v50.webp" width="100%" alt="MSRX · Future. Intelligence. Impact. Mrinal Singh Raja: 50 free apps for the web, Mac and iPhone. No paid tier, anywhere. Most need no sign-up.">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v46.webp"><img src="assets/btn-catalog-light-v46.webp" height="42" alt="Open all 46 apps"></picture></a>
+  <a href="https://www.msrx.co.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-catalog-dark-v50.webp"><img src="assets/btn-catalog-light-v50.webp" height="42" alt="Open all 50 apps"></picture></a>
   <a href="https://www.msrx.co.in/launcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-launcher-dark.webp"><img src="assets/btn-launcher-light.webp" height="42" alt="Install the launcher"></picture></a>
   <a href="https://apps.apple.com/us/developer/mrinal-singh-raja/id1879524280"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-appstore-dark.webp"><img src="assets/btn-appstore-light.webp" height="42" alt="App Store"></picture></a>
   <a href="https://mrinalsinghraja.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.webp"><img src="assets/btn-portfolio-light.webp" height="42" alt="Portfolio"></picture></a>
@@ -28,9 +28,9 @@
 
 ## Hi there, I'm Mrinal 👋
 
-Software engineer in Bengaluru. I build these because I enjoy building them: 46 apps are live right now: 28 on the web, 7 for the Mac and 11 for iPhone and iPad (each version counted as an app), plus a community library platform running for real readers.
+Software engineer in Bengaluru. I build these because I enjoy building them: 50 apps are live right now: 32 on the web, 7 for the Mac and 11 for iPhone and iPad. Each version counts as an app, and the web number includes three games and a community library running for real readers.
 
-**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 27 of the 28 web apps do not ask for an account either. Open one in a private window and it works.
+**Everything is free. Everywhere.** No paid tier, no subscription, no trial that expires, nothing to upgrade to. 30 of the 32 web apps do not ask for an account either; the other two are MSRX Planner, to sync, and the library, to borrow a book. Open one in a private window and it works.
 
 <h2 id="learn-kannada">নমস্কাৰ · नमस्ते · Hello → ನಮಸ್ಕಾರ <sub>· Community project: learn Kannada in Assamese, Hindi, Bengali, Odia, Tamil, Telugu, Malayalam, Marathi, Gujarati, Punjabi, Nepali, Marwari or English</sub></h2>
 
@@ -86,12 +86,12 @@ Software engineer in Bengaluru. I build these because I enjoy building them: 46 
 **Milestone, November 2026:** invited by Apple Developer Center Bengaluru to its full-day event "Build and grow your app on Apple platforms", with MSRX PDF Compressor named in the invitation. I am travelling that day, so I will miss this one, and I hope to join the next. [Read my post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528514958800601088/).
 
 <p align="center">
-  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v46.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 46 apps in one place, with search across apps and 238 tools"></a>
+  <a href="https://www.msrx.co.in"><img src="assets/cards/portal-v50.webp" width="840" alt="The MSRX catalog at www.msrx.co.in: all 50 apps in one place, with search across apps and 238 tools"></a>
 </p>
 
-<h2 id="web">Web <sub>· 28 apps, free, no install</sub></h2>
+<h2 id="web">Web <sub>· 32 apps, free, no install</sub></h2>
 
-Every card opens the app. Grouped the same way as the catalog.
+Every card opens the app. Grouped the same way as the catalog. The [three games](#play-and-read) and the [community library](#community) are in the count and have their cards further down.
 
 <h4 align="center">Study <sub>· 4</sub></h4>
 <p align="center"><sub>Plan a term, drill a topic, watch an equation move, or learn Kannada.</sub></p>
@@ -216,11 +216,12 @@ The newest is MSRX Split, approved for the App Store on 8 December: the iPhone e
 
 <h2 id="play-and-read">Play and read</h2>
 
-Two browser games, homages to the DOS classics, and two reading sites.
+Three browser games and two reading sites. Two of the games are homages to the DOS classics; Teen Patti is the Indian card game, for adults, with play chips only and no money.
 
 <p align="center">
   <a href="https://www.msrx.co.in/games/highway-rash"><img src="assets/cards/highway-rash.webp" width="408" alt="Highway Rash: a 3D motorbike brawl down five California roads"></a>
   <a href="https://www.msrx.co.in/games/dave-trophy-run"><img src="assets/cards/dave-trophy-run.webp" width="408" alt="Dave's Trophy Run: an EGA-style platformer: grab the trophy, reach the door"></a>
+  <a href="https://www.msrx.co.in/games/teen-patti"><img src="assets/cards/teen-patti.webp" width="408" alt="Teen Patti: the Indian three-card game for up to 12 friends, play chips only"></a>
   <a href="https://articles.msrx.co.in"><img src="assets/cards/articles.webp" width="408" alt="MSRX Articles: artificial intelligence, explained twice: once in plain words, once with the maths"></a>
   <a href="https://news.msrx.co.in"><img src="assets/cards/news.webp" width="408" alt="MSRX News: short, neutral briefs on AI and technology, every fact attributed"></a>
 </p>
